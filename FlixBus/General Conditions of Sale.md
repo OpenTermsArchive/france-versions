@@ -3,7 +3,7 @@ I. Conditions générales de vente et conditions générales de réservation
 
 _Les_ [_conditions générales de transport_](https://www.flixbus.fr/conditions-generales-de-transport) _sont disponibles sur la page dédiée._
 
-Version : 22/04/2025
+Version : 01/12/2026
 
 ### 1 Champ d’application
 
@@ -136,7 +136,7 @@ Ce bon d’achat d’annulation, non remboursable, sera valable 12 mois et pourr
 
 ### 6 Frais de service
 
-Des frais de service à hauteur de 0,99 € (ou le montant correspondant à la devise respective) seront appliqués à chaque réservation. Il s’agit de frais par commande (non par billet) pour l'utilisation du site Web ou de l'application, ainsi que d'autres outils destinés à optimiser l'expérience de la clientèle. Parmi ces outils, on retrouve par exemple la plateforme Gérer ma réservation depuis laquelle vous pouvez modifier un trajet ou encore ajouter un bagage.
+Des frais de service à hauteur de 1,39 € (ou le montant correspondant à la devise respective) seront appliqués à chaque réservation. Il s’agit de frais par commande (non par billet) pour l'utilisation du site Web ou de l'application, ainsi que d'autres outils destinés à optimiser l'expérience de la clientèle. Parmi ces outils, on retrouve par exemple la plateforme Gérer ma réservation depuis laquelle vous pouvez modifier un trajet ou encore ajouter un bagage.
 
 En cas d’annulation par le client, les frais de service ne seront pas remboursés. Pour les réservations par téléphone (service clientèle), dans l’une de nos agences ou chez l’un de nos revendeurs hors ligne, des frais supplémentaires peuvent s’appliquer.
 
@@ -165,7 +165,7 @@ II Dispositions dérogatoires des pays
 *   **Concernant 5.1 :** Le contrat de transport ne peut être modifié qu'en annulant le trajet et en achetant un nouveau billet. Ne pas utiliser son billet ne constitue pas une annulation du trajet et ne permet pas de demander un remboursement pour les trajets opérés par FlixBus Polska sp. z o.o. ou tout autre transporteur ayant son siège en Pologne.
 *   **Concernant 5.3 :** En Pologne, le passager ou la passagère peut opter pour un bon d'achat ou un remboursement. Le remboursement sera effectué sur le mode de paiement utilisé lors de la transaction.
 *   **Concernant 5.6 :** Les frais d’annulation ne s’appliquent pas aux correspondances opérées par FlixBus Polska sp. z o.o. ou tout Transporteur ayant son siège social en Pologne.
-*   **Concernant 6 :** Pour les paiements en zloty polonais, les frais de service s'élèvent à 3,99 PLN.
+*   **Concernant 6 :** Pour les paiements en zloty polonais, les frais de service s'élèvent à 5,69 PLN.
 
 **3. République tchèque**
 
