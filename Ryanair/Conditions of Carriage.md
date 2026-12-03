@@ -668,7 +668,7 @@ Pour des raisons de sécurité, les articles suivants ne doivent pas être plac�
 
 **8.7.3** Les objets qui ne conviennent pas au transport en soute (tels que les instruments de musique délicats mais de petite taille, les robes de mariée et les boîtes à chapeaux) peuvent être transportés en cabine s’ils peuvent être placés convenablement et en toute sécurité sur un siège en plus que vous avez payé. Pour réserver un siège en plus pour un objet, indiquez sur le formulaire de réservation « Article en supplément » comme nom de famille et « Siège » comme prénom. La mention « Siège Article en supplément » apparaîtra alors dans la réservation et sur la carte d’embarquement. Vous devrez saisir les détails de votre document de voyage pour le siège en plus lors du processus d’enregistrement en ligne. Il n’y a pas de franchise bagage pour le siège en plus. 
 
-Les sièges des rangées 1, 16 et 17 ne peuvent pas servir de sièges en plus pour des articles.
+Les sièges dans les rangées des issues de secours ne peuvent pas être des sièges supplémentaires pour des affaires.
 
 8.8 Animaux, cargaisons et cendres humaines
 
@@ -1395,7 +1395,7 @@ Les vélos électriques ne peuvent pas être transportés
 
 Les petits instruments de musique (guitare, violon ou alto par exemple) dont les dimensions dépassent celles autorisées pour un Bagage de cabine peuvent être transportés en cabine si un siège a été réservé et le prix correspondant a été payé. Aucune franchise de Bagage enregistré ou Bagage en cabine n’est associée à l’achat d’un siège supplémentaire.  
 
-Pour réserver un siège supplémentaire pour un objet, indiquez « ITEM SEAT » en guise de nom et « EXTRA » en guise de prénom. La mention « EXTRA ITEM SEAT » figurera alors sur votre réservation et votre coupon d’embarquement en ligne. Les informations du titre de voyage du Passager doivent être saisies au cours du processus d’enregistrement en ligne.  Les places réservées dans les rangées d’urgence 1,16 et 17 ne peuvent pas être réservées si vous avez pris un siège supplémentaire pour un objet/par confort.  
+Pour réserver un siège supplémentaire pour un objet, indiquez « ITEM SEAT » en guise de nom et « EXTRA » en guise de prénom. La mention « EXTRA ITEM SEAT » figurera alors sur votre réservation et votre coupon d’embarquement en ligne. Les informations du titre de voyage du Passager doivent être saisies au cours du processus d’enregistrement en ligne.  Les places réservées dans les rangées d’urgence ne peuvent pas être réservées si vous avez pris un siège supplémentaire pour un objet/par confort.  
 
 Pour des raisons de santé et de sécurité, nous n’acceptons pas les bagages individuels pesant plus de 32 kilos ou dont les dimensions combinées dépassent 81 cm (hauteur), 119 cm (largeur) et 119 cm (profondeur). Cette limite de poids ne s’applique pas aux fauteuils roulants. Nous ne sommes pas responsables si et dans la mesure où le dommage résulte d’un défaut inhérent, d’une qualité ou d’un vice du Bagage.
 
@@ -1898,6 +1898,8 @@ Trois types de sièges sont disponibles à la réservation : Sièges avec espace
   
 Les catégories de sièges, y compris les sièges avec espace supplémentaire pour les jambes, les sièges à l’avant et les sièges standard, peuvent varier selon le type d’avion assurant votre vol. La catégorie applicable pour chaque siège de votre vol correspond à celle affichée sur le plan de cabine durant la réservation, la sélection de siège, l’enregistrement ou le changement de siège.  
   
+Les sièges avec plus de place pour les jambes peuvent être situés dans une rangée d'issue de secours. Lorsqu'un siège avec plus de place pour les jambes est situé dans une rangée d'issue de secours, les conditions d'éligibilité de l'article 15.2 s'appliquent.  
+  
 Les clients qui modifient les dates ou les itinéraires de leur vol peuvent ne pas transférer leur siège réservé vers la nouvelle date ou le nouveau vol, mais se verront attribuer, sous réserve de disponibilité, un nouveau siège du même type.  
   
 Si l’avion utilisé pour votre vol change, votre numéro de siège et/ou les caractéristiques de votre siège sont susceptibles d’être modifiés. Si vous avez acheté un siège avec espace supplémentaire pour les jambes et que, pour des raisons qui nous sont imputables, nous ne fournissons pas un siège équivalent avec espace supplémentaire pour les jambes, vous avez droit au remboursement des frais payés pour ce siège, conformément à l’article 4.2.3 des présentes Conditions.   
@@ -1919,13 +1921,13 @@ Restrictions concernant les sièges
 
 Nous nous réservons le droit de réattribuer des sièges à tout moment pour des raisons opérationnelles ou de sécurité.  
 
-Pour des raisons de sécurité, pour être autorisé à avoir un siège de sortie d’urgence (rangées 1, 16 et 17), vous devez :  
+Pour des raisons de sécurité, pour être autorisé à avoir un siège de sortie d’urgence, vous devez :  
 
 1\. Avoir 16 ans ou plus ;  
 
 2\. Être désireux et capable d’aider en cas d’urgence ;  
 
-3\. Ne pas voyager avec un bébé (rangées 2 A, B, C, 15 et 18 incluses) ;  
+3\. Ne pas voyager avec un bébé;  
 
 4\. Ne pas être un client nécessitant une rallonge de ceinture de sécurité en raison de votre taille ;  
 
