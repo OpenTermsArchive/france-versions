@@ -2534,9 +2534,7 @@ complète
 
 montant
 
-maximum
-
-par
+maximum par
 
 opération
 
@@ -2548,9 +2546,9 @@ opération
 
 montant
 
-maximum
+maximum par
 
-par jour
+jour
 
 
 
@@ -2560,35 +2558,13 @@ par jour
 
 de quatre
 
-opérations
+opérations par
 
-par jour)
-
-
-
-Strictement
-
-inférieur à 3
-
-000 €
+jour)
 
 
 
-Strictement
-
-inférieur à 3
-
-000 €
-
-
-
-Strictement
-
-inférieur à 3
-
-000 €
-
-
+3 000 € 3 000 € 3 000 €
 
 1 000 €
 
@@ -2596,51 +2572,15 @@ inférieur à 3
 
 montant
 
-maximum
+maximum par
 
-par mois
+mois
 
 calendaire
 
 
 
-Strictement
-
-inférieur à 3
-
-000 €\*\*
-
-
-
-Strictement
-
-inférieur à 3
-
-000 €
-
-
-
-Strictement
-
-inférieur à 3
-
-000 €
-
-
-
-Strictement
-
-inférieur à 3
-
-000 €
-
-
-
-Strictement
-
-inférieur à
-
-3 000 €
+3 000 €\*\* 3 000 € 3 000 € 3 000 € 3 000 €
 
 
 
@@ -2650,17 +2590,15 @@ partielle \*\*\*
 
 montant
 
-maximum
-
-par
+maximum par
 
 opération
 
 
 
-450 € ou
+450 € ou 500€
 
-500€ \*\*
+\*\*
 
 450€ ou
 
@@ -2678,29 +2616,31 @@ opération
 
 500€
 
-450€
+450€ ou
+
+1000€
 
 
 
 montant
 
-maximum
+maximum par
 
-par jour
+jour
 
 
 
-450 € ou 1
+450 € ou
 
-000 €\*\*
+1 000 €\*\*
 
 (dans la limite
 
 de quatre
 
-opérations
+opérations par
 
-par jour)
+jour)
 
 
 
@@ -2718,15 +2658,15 @@ par jour)
 
 450€ ou
 
-5 000€
+500€
 
 
 
 montant
 
-maximum
+maximum par
 
-par mois
+mois
 
 calendaire
 
@@ -2782,6 +2722,12 @@ alors de plafonds individuels. Par défaut, les plafonds visés ci-dessus pour l
 
 complètes seront appliqués automatiquement.
 
+L’EME se réserve le droit de valider ou non les demandes d’augmentation individuelles de plafonds,
+
+ainsi que de modifier ces plafonds individuels, en communiquant ces modifications à l’Utilisateur par les
+
+moyens appropriés prévus aux Conditions d’utilisation.
+
 Conditions générales d’utilisation du Service Orange Money Europe (« CGU »)
 
 Version du 16 novembre 2026
@@ -2789,14 +2735,6 @@ Version du 16 novembre 2026
 
 
 22
-
-
-
-L’EME se réserve le droit de valider ou non les demandes d’augmentation individuelles de plafonds,
-
-ainsi que de modifier ces plafonds individuels, en communiquant ces modifications à l’Utilisateur par les
-
-moyens appropriés prévus aux Conditions d’utilisation.
 
 
 
