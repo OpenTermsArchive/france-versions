@@ -1484,26 +1484,43 @@ Frais de service Airbnb
 
 =============================
 
-Afin de contribuer au bon fonctionnement d'Airbnb et de couvrir les coûts de nos services, tels que l'assistance utilisateurs 24h/24, 7j/7, nous appliquons des frais de service lorsqu'une réservation est confirmée.
+Airbnb charges a service fee on every booking to help Airbnb run smoothly for hosts and guests. The fee is applied to the booking subtotal (includes the nightly price and any additional fees charged by the host, but excludes the guest service fee and taxes) and covers the cost of Airbnb products and services, including payment processing, marketing, and 24/7 customer service.
 
-Il existe 2 structures tarifaires pour les séjours : le partage des frais et les frais uniques.
+There are 2 service fee structures for stays: a single fee, which applies to almost all home hosts, and a split fee.
 
-Nous faisons actuellement passer tous les hôtes de logements à des frais de service uniques. La tarification avec partage des frais est progressivement supprimée et ne sera plus disponible une fois que tous les hôtes auront effectué cette transition. Dès que ce sera le cas pour votre compte, vous ne pourrez plus revenir en arrière.
+In 2026, home hosts switched to a single service fee. Bookings made before you switched to the single fee stay on the split fee structure and appear that way in your earnings breakdown, even if the stay happened after you switched to a single service fee.
 
-  
+For the impact of cancellations on service fees, learn how to [refund your guest](https://www.airbnb.fr/help/article/165) or [change the price of a confirmed reservation](https://www.airbnb.fr/help/article/1505). For guest refund rules, see [service fee refunds for home stays](https://www.airbnb.fr/help/article/1345).
 
-Toutefois, ce changement ne s'appliquera qu'aux nouvelles réservations. Celles effectuées avant la transition ne seront pas concernées, même si le séjour a lieu après.
+Dans cet article
 
-Frais de service Airbnb pour les hôtes de logements
----------------------------------------------------
+*   [Airbnb service fees for home hosts](#section-heading-0)
+*   [Consulter les frais de service hôte d'une réservation](#section-heading-1)
+*   [VAT charges](#section-heading-2)
+*   [Airbnb service fees for service and experience hosts](#section-heading-3)
 
-### 1\. Frais partagés
+Airbnb service fees for home hosts
+----------------------------------
 
-Les frais sont répartis entre l'hôte et le voyageur.
+### 1\. Single fee
 
-**Frais de service hôte**
+With this structure, hosts pay a single service fee. Most hosts pay a 15.5% single service fee. For listings in Brazil and Mexico, the single fee is 16%.
 
-La plupart des hôtes paient des frais de service de 3 %. Toutefois, certains paient plus. Des frais de 4 % sont appliqués pour les logements situés au Brésil et au Mexique. Pour calculer le versement de l'hôte, les frais sont automatiquement déduits du prix total (les frais de service correspondent à un pourcentage du prix par nuit et des éventuels [frais facturés par l'hôte](https://www.airbnb.fr/help/article/2799), mais n'incluent pas les taxes et les frais de service voyageur).  
+### 2\. Split-fee
+
+This fee is split between the host and the guest.
+
+**Host service fee**
+
+With split fee, most hosts pay a 3% service fee, but some pay more. Hosts pay a 4% fee for listings in Brazil and Mexico. The fee is automatically deducted from the total price (service fees are a percentage of the nightly price and any [fees charged by the host](https://www.airbnb.fr/help/article/2799), but exclude the guest service fee and taxes) to calculate the host payout.
+
+**Guest service fee**
+
+The guest service fee can be found in the **Price breakdown** before [booking a reservation](https://www.airbnb.fr/help/article/85).
+
+Guests pay a service fee ranging from 14.1% to 16.5% of the booking subtotal (the booking subtotal includes the nightly price and any additional fees charged by the host, but excludes the guest service fee and taxes). The guest service fee varies based on a variety of factors and may be higher or lower depending on the booking.
+
+For bookings where the guest pays using a different currency from the one set by the host for their listing, we adjust our fees to align with the value we provide our guests. For these cross-currency bookings, the guest service fee will include an additional amount, resulting in a guest service fee of up to 16.5% of the booking subtotal.
 
 Consulter les frais de service hôte d'une réservation
 -----------------------------------------------------
@@ -1518,32 +1535,17 @@ Ordinateur de bureauApplication iOSApplication AndroidNavigateur mobile
 4.  Cliquez sur une transaction pour l'ouvrir.
 5.  Sous **Revenus**, rendez-vous dans la section **Frais de service Airbnb**.
 
-**Frais de service voyageur**
+VAT charges
+-----------
 
-Les frais de service voyageur se trouvent dans le **détail du prix** avant de [réserver](https://www.airbnb.fr/help/article/85).
+Depending on the laws of the jurisdiction involved, [VAT](https://www.airbnb.fr/help/article/436) may be charged on the above fees. The service fee shown to hosts and guests is VAT inclusive, where applicable. Learn more about [how taxes on the single service fee work](https://www.airbnb.fr/resources/hosting-homes/a/simplifying-service-fees-on-airbnb-771#how-taxes-on-the-single-service-fee-work).
 
-Les voyageurs paient des frais de service allant de 14,1 à 16,5 % du sous-total de la réservation (celui-ci comprend le prix par nuit et les frais supplémentaires facturés par l'hôte, mais exclut les frais de service voyageur et les taxes). Les frais de service voyageur varient en fonction de plusieurs facteurs et peuvent être plus ou moins élevés selon la réservation.
+Airbnb service fees for service and experience hosts
+----------------------------------------------------
 
-Concernant les réservations payées dans une autre devise que celle fixée par l'hôte pour son annonce, les frais sont ajustés pour tenir compte de la qualité du service proposée aux voyageurs. Pour ce type de réservation, les frais de service voyageur incluent un montant supplémentaire. En conséquence, ils peuvent aller jusqu'à 16,5 % du sous-total de la réservation.
+For service reservations, we typically charge a single 15% service fee, with a minimum fee of $6 USD (or the local currency equivalent), which may vary based on the daily exchange rate. For experience reservations, we typically charge a single 20% service fee.
 
-2\. Frais uniques
------------------
-
-Dans ce cas, la totalité des frais est déduite du versement de l'hôte. Pour la plupart des hôtes, les frais s'élèvent à 15,5 %. En général, les autres hôtes paient entre 14 et 16 %, mais ceux qui ont une annonce au Brésil ou au Mexique paient 16 %.
-
-Cette structure tarifaire est obligatoire pour la plupart des hôtes, y compris pour les établissements d'accueil traditionnels (tels que les hôtels, les appart'hôtels et autres), les [hôtes qui utilisent un logiciel de gestion de logements](https://www.airbnb.fr/help/topic/1493) et ceux qui exercent leur activité dans un pays qui applique cette tarification.  
-
-TVA
----
-
-Selon la législation en vigueur dans le territoire concerné, la [TVA](https://www.airbnb.fr/help/article/436) peut être appliquée aux frais ci-dessus. Les frais de service indiqués aux hôtes et aux voyageurs incluent la TVA, le cas échéant.
-
-Nous nous réservons le droit de modifier nos frais de service à tout moment. Toute modification sera effectuée conformément à nos Conditions de service.
-
-Frais de service Airbnb pour les hôtes de service et d'expérience
------------------------------------------------------------------
-
-Pour les réservations de services, nous facturons généralement des frais de 15 %, avec un minimum de 6 dollars US (ou l'équivalent en devise locale). Ces frais peuvent varier en fonction du taux de change quotidien. Pour les réservations d'expériences, nous facturons généralement des frais de service de 20 %.
+We reserve the right to change our service fees at any time, and any changes will be made in accordance with our [Terms of Service](https://www.airbnb.fr/help/article/2908).
 
 Est-ce que cela vous a été utile ?
 
