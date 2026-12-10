@@ -332,7 +332,6 @@ Pour de plus amples informations sur les modalités d'utilisation des téléchar
 
 Le prix des téléchargements d’enregistrements musicaux et des offres d’abonnement QOBUZ sont indiqués sur le Site dans la devise du pays du Client. Pour toutes les ventes en téléchargement d'un montant inférieur à 10 euros, Xandrie se réserve le droit de facturer aux clients des frais destiné à couvrir les coûts de fonctionnement du service.
 
-  
 Le prix des téléchargements d’enregistrements musicaux et des offres d’abonnement QOBUZ comprendra le prix du produit plus toute TVA (taxe sur la valeur ajoutée) applicable à la date du téléchargement ou du paiement.
 
   
@@ -500,8 +499,6 @@ b)     Créditer son compte : le portefeuille et les Qobuz coins
 
 L'utilisation par le Client de son portefeuille est conditionnée à l'existence d'un compte Qobuz ainsi que l’acceptation des présentes CGUV.  
 Le portefeuille ne peut être activé et utilisé que dans le pays où XANDRIE SA propose au Client une offre de Téléchargement d'enregistrements musicaux.  
-  
- 
 
 Le Client pourra ensuite utiliser le solde de son portefeuille pour l'achat des produits Qobuz, à partir du site internet ou de l'Application Qobuz,  
 
@@ -535,18 +532,14 @@ Le Solde est non remboursable et ne peut être échangé contre des espèces ou 
 
 XANDRIE SA se réserve le droit, à sa seule discrétion, de limiter le montant maximum du Solde qui peut être porté au crédit du compte Qobuz du Client. 
 
-Le Client est le seul responsable de toute utilisation du Solde. 
-
-  
- 
+Le Client est le seul responsable de toute utilisation du Solde.  
 
 4.  Durée de validité
     
 
 Le montant crédité sur le Solde via paiement par carte bancaire ou tout autre Moyen de Paiement est valide pour une durée de cinq (5) ans à partir de la date d'achat.
 
-Chaque montant crédité sur le Solde ne peut être utilisé ni restitué au-delà de la période de validité indiquée.  
- 
+Chaque montant crédité sur le Solde ne peut être utilisé ni restitué au-delà de la période de validité indiquée.
 
 En cas de cumuls des montants, les fonds sur le Solde seront d’abord déduits par date d’expiration des Qobuz Coins générés, puis par date de création des Qobuz Coins générés. 
 
@@ -563,17 +556,19 @@ L'achat et l'utilisation des Cartes par un Client ne peut être effectué que da
 
 2.  Activation de la Carte
     
-
-La Carte doit être saisie à l'endroit désigné sur le site web ou sur l'Application Qobuz. 
+    La Carte doit être saisie à l'endroit désigné sur le site web ou sur l'Application Qobuz. 
+    
 
 Après activation, la Carte ne peut plus être utilisée à nouveau.   
+
+  
 
 Le Client peut consulter les Cartes activées sur son compte dans la rubrique « [Offrez Qobuz](https://www.qobuz.com/fr-fr/offer-qobuz) ». 
 
 3.  Utilisation du solde de la carte cadeaux streaming
     
-
-La Carte streaming ne peut être utilisée que sur le site web Qobuz.
+    La Carte streaming ne peut être utilisée que sur le site web Qobuz.
+    
 
 La Carte streaming est valable uniquement pour les offres d'abonnement Qobuz Studio Solo.  
 La Carte streaming n'est pas cumulable avec l'offre d'abonnement Qobuz en cours du Client. 
@@ -632,13 +627,17 @@ Les modalités de calcul du Programme (forfaits ou pourcentages, bases de calcul
 
 **12.       Absence de droit de rétractation**
 
-Conformément aux dispositions de l'Article L221-28-13° du Code de la consommation, le Client reconnaît et accepte expressément, en acceptant les présentes CGUV lors de son achat (i), que la fourniture du Téléchargement commence immédiatement après la validation de son achat et (ii) reconnaît et accepte en conséquence de ne pas bénéficier du droit de rétractation et du délai de quatorze (14) jours francs lié à la vente en ligne ou à distance tels que prévus dans le Code de la Consommation.
+**a) Téléchargements** 
 
-En conséquence, aucune demande de rétractation, d'annulation ou de remboursement ne sera recevable après chaque Téléchargement.
+Conformément à l'article L221-28-13° du Code de la consommation, le droit de rétractation ne peut être exercé pour la fourniture d'un contenu numérique non fourni sur support matériel, lorsque le Client, avant la validation de sa commande, a donné son accord préalable exprès pour que la fourniture commence immédiatement et a reconnu perdre son droit de rétractation, au moyen de la case prévue à cet effet. 
 
-De la même façon, le Client reconnaît et accepte expressément en acceptant les présentes CGUV lors de son inscription (i) que la fourniture du Service d’écoute de musique en ligne commence immédiatement après la validation de son abonnement à l’une des offres de streaming QOBUZ et (ii) reconnaît et accepte en conséquence de ne pas bénéficier du droit de rétractation et du délai de quatorze jours francs lié à la vente en ligne ou à distance tels que prévus dans le Code de la Consommation.
+  
 
-En conséquence, aucune demande de rétractation, d'annulation ou de remboursement ne sera recevable pour la période souscrite.
+**b) Abonnements streaming** 
+
+Le Client dispose d'un délai de quatorze (14) jours à compter de la souscription pour exercer son droit de rétractation. 
+
+Toutefois, le Client reconnaît et accepte expressément en acceptant les présentes CGUV lors de son inscription que la fourniture du Service d’écoute de musique en ligne commence immédiatement après la validation de son abonnement à l’une des offres de streaming QOBUZ. 
 
 **13.       Désactivation et suppression du compte**
 
@@ -754,6 +753,8 @@ Pour bénéficier de l’offre PREMIUM, tout Client du Site devra avoir préalab
 La souscription à l’offre PREMIUM est proposée par XANDRIE SA pour une durée d’un mois ou d’un an.
 
 XANDRIE SA se réserve le droit de proposer à ses Clients une offre d’essai ou de découverte de son offre PREMIUM pour des durées variables.
+
+  
 
 La période d'essai est réservée à tout nouvel abonné et chaque utilisateur a le droit à une seule période d'essai. 
 
@@ -963,6 +964,8 @@ Le Client pourra interrompre son abonnement à l’offre STUDIO FAMILLE à laque
 La prise en compte de la résiliation sera notifiée par courrier électronique au Client mais ne sera effective qu'à l'issue de la période en cours de souscription sous réserve que sa notification ait été envoyée au moins quarante-huit (48) heures avant son terme.
 
 En cas de non-respect du délai de résiliation, l'abonnement sera automatiquement renouvelé.
+
+  
 
 Dans le cadre d'abonnement annuel, XANDRIE SA s'engage à informer le Client, au plus tôt trois (3) mois et au plus tard un (1) mois avant la date de reconduction de l'offre, de sa faculté de ne pas reconduire l'abonnement streaming QOBUZ auquel il a initialement souscrit.
 
