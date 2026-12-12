@@ -5,11 +5,11 @@ Conformément aux dispositions de la loi n° 2004-575 du 21 juin 2004 pour la co
 
 ### **Édition du site** 
 
-Le site legalstart.fr est édité par la société StartPlace, société par actions simplifiée au capital de 29.095,20 euros, dont le siège social est situé 65 rue de la croix, 92000 Nanterre, immatriculée au Registre du Commerce et des Sociétés de Nanterre sous le numéro 814 428 785  (Siret n°900 7583 430 0017 et TVA intracommunautaire n° FR56900758343).
+Le site legalstart.fr est édité par la société StartPlace, société par actions simplifiée au capital de 29.095,20 euros, dont le siège social est situé 65 rue de la croix, 92000 Nanterre, immatriculée au Registre du Commerce et des Sociétés de Nanterre sous le numéro 814 428 785  (Siret n° 814 428 785 00152 et TVA intracommunautaire n° FR24814428785).
 
 ### **Responsable de publication** 
 
-Monsieur Racem Flazi, Directeur Général de StartPlace SAS
+Monsieur Racem Flazi, Président de StartPlace SAS
 
 ### **Hébergeur** 
 
@@ -19,7 +19,7 @@ Le site legalstart.fr est hébergé par la société Heroku Inc., 650 7th Street
 
 *   Par téléphone : 01 76 39 00 60
 *   Par email : contact@legalstart.fr
-*   Par courrier : Legalstart.fr (StartPlace SAS), 60 rue d'Hauteville, 75010 Paris
+*   Par courrier : Legalstart.fr (StartPlace SAS), 60 rue François Ier, 75008 Paris
 
 ### **En savoir plus**
 
