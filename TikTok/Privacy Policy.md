@@ -1,4 +1,4 @@
-Non-U.S.
+Hors États-Unis
 
 Politique de confidentialité
 
