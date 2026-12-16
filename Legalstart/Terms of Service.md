@@ -9,11 +9,11 @@ Conditions générales du site Legalstart.fr
 
 [Legalstart](https://www.legalstart.fr/)•Conditions générales du site Legalstart.fr
 
-Date de dernière mise à jour : 10 décembre 2026
+Date de dernière mise à jour : 15 décembre 2026
 
 **ENTRE :**
 
-**StartPlace** (ayant pour nom commercial LegalStart), société par actions simplifiée au capital de 29 095,20 euros, dont le siège social est situé 65 rue de la Croix, – 92000 Nanterre, immatriculée au Registre du Commerce et des Sociétés de Nanterre sous le numéro 814 428 785, ci-après la « **Société** » ou « **LegalStart** », en sa qualité d’éditeur du site internet legalstart.fr ou de toute déclinaison, notamment les applications y compris les applications mobiles, sur tout type de plateforme et de support de ce site, y compris sur les sites des Partenaires, le cas échéant, ci-après, individuellement ou collectivement, le « **Site** »,
+**StartPlace** (ayant pour nom commercial Legalstart), société par actions simplifiée au capital de 29 095,20 euros, dont le siège social est situé 65 rue de la Croix, – 92000 Nanterre, immatriculée au Registre du Commerce et des Sociétés de Nanterre sous le numéro 814 428 785, ci-après la « **Société** » ou « **Legalstart** », en sa qualité d’éditeur du site internet legalstart.fr ou de toute déclinaison, notamment les applications y compris les applications mobiles, sur tout type de plateforme et de support de ce site, y compris sur les sites des Partenaires, le cas échéant, ci-après, individuellement ou collectivement, le « **Site** »,
 
 **ET :**
 
@@ -103,7 +103,7 @@ L’utilisation ininterrompue des Services et/ou Abonnement, à l’exclusion du
 
 La Société se réserve le droit de modifier les Conditions générales, lesquelles prendront effet dès leur publication sur le Site et seront applicables à tout nouvel achat sur le Site. Les modifications éventuelles ne peuvent avoir aucune incidence sur les achats effectués sur le Site antérieurement à leur publication, lesquels achats restent soumis aux Conditions générales telles qu’acceptées par le Client lors de la validation de chaque achat.
 
-##### 2.3.2. Mises à jour des Conditions générales d’utilisation
+##### 2.3.3. Mises à jour des Conditions générales d’utilisation
 
 La Société se réserve le droit de modifier les Conditions générales d’utilisation, lesquelles prendront effet dès leur publication sur le Site. Les modifications éventuelles ne peuvent avoir aucune incidence sur les visites effectuées sur le Site antérieurement à leur publication.
 
@@ -396,11 +396,11 @@ _13° De fourniture d’un contenu numérique non fourni sur un support matérie
 
 En effet, compte tenu de la nature des Services consistant en la fourniture de Documents, qui sont des contenus numériques, ces exceptions au droit de rétractation trouvent pleinement à s’appliquer.
 
-En ce qui concerne les Abonnements, conformément aux règles françaises en vigueur en matière de vente à distance, le Client a la possibilité de renoncer à sa souscription à l’Abonnement par courriel ou par lettre adressée à la Société à l’adresse suivante : StartPlace (LegalStart), 60 rue François 1ier – 75008 Paris – France, dans un délai de rétractation de **quatorze (14) jours** à compter de la date de souscription à l’Abonnement. Le contrat cessera à la date de réception de la lettre de renonciation et les cotisations déjà versées seront remboursées.
+En ce qui concerne les Abonnements, conformément aux règles françaises en vigueur en matière de vente à distance, le Client a la possibilité de renoncer à sa souscription à l’Abonnement par courriel ou par lettre adressée à la Société à l’adresse suivante : StartPlace (Legalstart), 60 rue François 1er – 75008 Paris – France, dans un délai de rétractation de **quatorze (14) jours** à compter de la date de souscription à l’Abonnement. Le contrat cessera à la date de réception de la lettre de renonciation et les cotisations déjà versées seront remboursées.
 
 Pour ce faire, le Client peut utiliser le modèle de lettre ci-après :
 
-_« Je soussigné(e) M…………………………………. (nom, prénom, adresse) vous notifie par la présente ma décision d’exercer mon droit de rétractation concernant le contrat d’abonnement StartPlace (LegalStart), souscrit à distance le \[Date de souscription\]._
+_« Je soussigné(e) M…………………………………. (nom, prénom, adresse) vous notifie par la présente ma décision d’exercer mon droit de rétractation concernant le contrat d’abonnement StartPlace (Legalstart), souscrit à distance le \[Date de souscription\]._
 
 _Fait à ……… le ……….… signature ……… »._
 
@@ -474,7 +474,7 @@ Afin d’améliorer l’expérience utilisateur sur le Site ou à des fins de re
 
 Toutes les données à caractère personnel collectées et utilisées dans ce cadre seront traitées conformément à la politique de protection des données de la Société. Le Client peut solliciter la Société pour toute question à l’adresse mail suivante : [contact@legalstart.fr](mailto:contact@legalstart.fr).
 
-**16.2. Signature électronique des documents et notamment des Documents modélisés**
+#### 16.2. Signature électronique des documents et notamment des Documents modélisés
 
 Dans le cadre d’un Service ou d’un Abonnement, la Société a mis en place un module de signature électronique des Documents modélisés en partenariat avec une entreprise tierce ayant obtenu toutes les autorisations nécessaires auprès des autorités compétentes. Les conditions générales de cette solution de signature électronique sont donc applicables à ladite signature électronique. **La responsabilité de la Société ne pourra aucunement être engagée par le Client ou ses ayants-droits en cas de préjudice subi suite à l’utilisation du module de signature électronique, ce que reconnait expressément le Client.**
 
@@ -522,15 +522,15 @@ Les stipulations de cet article 16.7 ne sont pas applicables aux Services Partic
 
 Le fait pour la Société de ne pas se prévaloir, à titre temporaire ou à titre permanent, de l’application d’une ou plusieurs stipulations des Conditions générales ou Conditions particulières ne pourra en aucun cas être interprété comme une renonciation par celle-ci à ses droits pour l’avenir, comme dispensant le Client d’accomplir la ou les obligation(s) contenue(s) dans ladite ou lesdites stipulation(s) et comme une renonciation par la Société à se prévaloir du reste des Conditions générales ou Conditions particulières applicables.
 
-#### 16.8. Election de domicile
+#### 16.9. Election de domicile
 
 Les Parties, dans le cadre de l’exécution des Conditions générales, font élection de domicile à leur siège respectif.
 
-#### 16.9. Clause de porte-fort
+#### 16.10. Clause de porte-fort
 
 Le Client se porte fort du respect de l’ensemble des termes et conditions des Conditions générales, des Conditions générales d’Utilisation et des Conditions particulières par ses dirigeants, collaborateurs, prestataires et ayants-droits, incluant sa ou ses compagnies d’assurances.
 
-#### 16.10. Stipulations finales diverses
+#### 16.11. Stipulations finales diverses
 
 La Société a mis en place des systèmes de journalisation qui permettent de conserver, dans les systèmes informatiques de la Société, une trace des différentes actions menées par le Client et la Société. Ces journaux sont conservés conformément à la Politique de protection des données disponible sur le Site.
 
@@ -563,10 +563,6 @@ Coordonnées de l’instance de médiation :
 CM2C, 14 rue Saint Jean, 75017 Paris
 
 Adresse e-mail : contact@cm2c.net
-
-Le Client est également informé qu’il peut, également recourir à la plateforme de Règlement en Ligne des Litige (RLL) :
-
-[https://webgate.ec.europa.eu/odr/main/index.cfm?event=main.home.show&lng=FR](https://webgate.ec.europa.eu/odr/main/index.cfm?event=main.home.show&lng=FR).
 
 Sous réserve des dispositions légales d’ordre public applicables, tout différend lié ou résultant de la validité, de l’exécution, de l’interprétation ou de la formation des Conditions générales ou Conditions particulières fera l’objet en priorité d’une demande à la Société pour obtenir une solution amiable et à défaut de conciliation, à la compétence exclusive des juridictions de Paris (France). Cette clause n’est pas applicable aux Services Particuliers.
 
@@ -873,7 +869,7 @@ Le Client reconnaît que des fonctionnalités supplémentaires de l’Applicatio
 
 #### 3.2. Accès à l’Application
 
-**3.2.1.** L’Application est accessible sur : [https://hub.legalstart.fr/](https://hub.legalstart.fr/), ci-après le « **Site LegalStart Business** ».
+**3.2.1.** L’Application est accessible sur : [https://hub.legalstart.fr/](https://hub.legalstart.fr/), ci-après le « **Site Legalstart Business** ».
 
 **3.2.2.** Le Client reconnaît (i) qu’il dispose de la compétence et des moyens nécessaires pour accéder et utiliser l’Application, en particulier, qu’il dispose d’un accès à Internet, préalablement souscrit chez le fournisseur de son choix, dont le coût est à sa charge, (ii) que la qualité et la fiabilité des transmissions dépendent des infrastructures de réseaux sur lesquelles les transmissions circulent, et sont aléatoires, ceci pouvant conduire à des pannes ou des saturations des réseaux, plaçant le Client dans l’incapacité d’accéder à l’Application, (iii) qu’il lui appartient d’assurer la sécurité de son équipement terminal et des Données du Client, logiciels ou tout autre équipement à sa disposition, notamment contre toute contamination par virus ou tentative d’intrusion dont il pourrait être victime et (iv) que tout équipement connecté au Site Legalstart Business ou à l’Application est et demeure sous son entière responsabilité, notamment en cas de dommage résultant, directement ou indirectement, de sa connexion au Site Legalstart Business ou à l’Application.
 
@@ -1082,7 +1078,7 @@ Les stipulations de cet article fixent les limites de la responsabilité de la S
 
 **13.1.3.** Selon la finalité poursuivie, les données peuvent être collectées et traitées par l’un des Responsables Conjoints de Traitement.
 
-**13.1.4.** La Société a désigné un délégué à la protection des données dont les coordonnées sont : la Société (DPO) 60 rue François 1ier – 75008 Paris. Swan a désigné un délégué à la protection des données dont les coordonnées sont : Swan (DPO) 95, avenue du Président Wilson – 93100 Montreuil.
+**13.1.4.** La Société a désigné un délégué à la protection des données dont les coordonnées sont : la Société (DPO) 60 rue François 1er – 75008 Paris. Swan a désigné un délégué à la protection des données dont les coordonnées sont : Swan (DPO) 95, avenue du Président Wilson – 93100 Montreuil.
 
 **13.1.5.** Dans le cadre des présentes, les Responsables Conjoints de Traitement portent à la connaissance du Client et des Utilisateurs le détail concernant les finalités poursuivies par la Société et Swan.
 
@@ -1260,7 +1256,7 @@ Conformément au Code monétaire et financier, le droit d’accès à ces donné
 
 Pour exercer de tels droits, l’Utilisateur/Personne Physique peut adresser un courrier à :
 
-la Société (DPO) 60 rue François 1ier – 75008 Paris ou par mail à [privacy@legalstart.fr](mailto:privacy@legalstart.fr) .
+la Société (DPO) 60 rue François 1er – 75008 Paris ou par mail à [privacy@legalstart.fr](mailto:privacy@legalstart.fr) .
 
 Swan (DPO) 95, avenue du Président Wilson – 93100 Montreuil ou par mail à [data.privacy@swan.io](mailto:data.privacy@swan.io)
 
@@ -1483,7 +1479,7 @@ Les définitions ci-après communiquées sont applicables au Service de dépôt 
 *   « **Frais d’Abonnement** » : désigne les frais forfaitaires prélevés périodiquement par la Société en contrepartie de l’accès aux Services dans le cadre d’un Pack pour le Client.
 *   « **Frais d’opérations** » : désigne les frais prélevés par Swan ou la Société en contrepartie de la réalisation de Services offerts par Swan et la Société et non couverts par le Pack applicable au Client. Les Frais d’opération comprennent notamment tous les frais liés à l’exécution d’une Opération de paiement, à l’utilisation d’une Carte ou à des Opérations spéciales
 *   « **Jour ouvré** » : désigne un jour calendaire à l’exception des samedis, dimanches et jours fériés en France métropolitaine.
-*   « **Mois** » : désigne un mois calendaire entre le 1ier du mois et le dernier jour du mois (28,29,30 ou 31 en fonction du mois concerné
+*   « **Mois** » : désigne un mois calendaire entre le 1er du mois et le dernier jour du mois (28,29,30 ou 31 en fonction du mois concerné
 *   « **Monnaie électronique** » : désigne la valeur monétaire disponible représentant une créance du Client sur Swan. La Monnaie électronique est émise par Swan contre la remise des fonds en euros correspondants par le Client. Swan la conserve sous une forme électronique sur son serveur par l’instruction sur un Compte de Monnaie électronique ouvert à cet effet.
 *   « **Opération de paiement** » : désigne le transfert de fonds d’un Client à un autre compte, réalisés dans les conditions prévues aux Conditions spécifiques applicables à l’Abonnement Compte Pro. Les Opérations de paiement peuvent être liées ou non à de la Monnaie électronique.
 *   « **Opérations spéciales** » : désigne les virements instantanés et les retraits par Carte.
@@ -1742,8 +1738,8 @@ La demande de résiliation des présentes par le Client peut être effectuée 
 
 **Abonnement – Facturation mensuelle** :
 
-*   Si la demande de résiliation émanant du Client est adressée à la Société entre le 1ier et le 15 du mois et sous réserve que l’ensemble des Frais ait été payés précédemment, la résiliation sera effective dès le mois suivant (ex : le Client fait la demande de résiliation le 3 juillet 2024, celle-ci sera effective le 1ier août 2024 sous réserve que le Client ait réglé l’ensemble des Frais. Le Compte Pro ne sera plus accessible au Client à compter du 1ier août 2024).
-*   Si la demande de résiliation émanant du Client est adressée à la Société à partir du 16 du mois (minuit et une minute) et sous réserve que l’ensemble des Frais ait été payés précédemment, la résiliation sera effective à la fin du deuxième mois suivant cette demande (ex : le Client fait la demande de résiliation le 20 juillet 2024, celle-ci sera effective le 1ier septembre 2024 sous réserve que le Client ait réglé l’ensemble des Frais. Le Compte Pro ne sera plus accessible au Client à compter du 1ier septembre 2024).
+*   Si la demande de résiliation émanant du Client est adressée à la Société entre le 1er et le 15 du mois et sous réserve que l’ensemble des Frais ait été payés précédemment, la résiliation sera effective dès le mois suivant (ex : le Client fait la demande de résiliation le 3 juillet 2024, celle-ci sera effective le 1er août 2024 sous réserve que le Client ait réglé l’ensemble des Frais. Le Compte Pro ne sera plus accessible au Client à compter du 1er août 2024).
+*   Si la demande de résiliation émanant du Client est adressée à la Société à partir du 16 du mois (minuit et une minute) et sous réserve que l’ensemble des Frais ait été payés précédemment, la résiliation sera effective à la fin du deuxième mois suivant cette demande (ex : le Client fait la demande de résiliation le 20 juillet 2024, celle-ci sera effective le 1er septembre 2024 sous réserve que le Client ait réglé l’ensemble des Frais. Le Compte Pro ne sera plus accessible au Client à compter du 1er septembre 2024).
 
 Afin d’assurer le paiement des sommes dues par le Client à la Société ou à Swan ainsi que pour garantir la bonne fin des Opérations de paiement, le Client s’engage à maintenir un solde suffisant sur son Compte Pro.
 
@@ -2005,7 +2001,7 @@ Le Client s’engage à informer, immédiatement, la Société en cas de récept
 
 Le Client reconnaît qu’au titre de la Prestation de domiciliation il doit s'acquitter du Prix.
 
-Le Prix, fixé dans le Contrat de domiciliation au moment de sa signature, **pourra être révisé par la Société, au 1ier janvier de chaque année, à hauteur de cinq pour cent (5%) maximum. Le Client donne dès à présent son accord à cette révision du Prix.**
+Le Prix, fixé dans le Contrat de domiciliation au moment de sa signature, **pourra être révisé par la Société, au 1er janvier de chaque année, à hauteur de cinq pour cent (5%) maximum. Le Client donne dès à présent son accord à cette révision du Prix.**
 
 Le Prix est payé d’avance et selon la périodicité fixée au Contrat de domiciliation.
 
@@ -2029,7 +2025,7 @@ La demande de résiliation du Contrat de domiciliation par le Client doit se fai
 
 La résiliation donnera lieu à l’application d’un préavis de trois (3) mois, dont le point de départ est la fin de la dernière période facturée. Aux fins d’éviter toute confusion, il est reconnu par le Client que s’il sélectionne un abonnement annuel au titre de la domiciliation de son entreprise, ce dernier est engagé pendant toute cette période d’un (1) an ; s’il sélectionne un abonnement bi-annuel au titre de la domiciliation de son entreprise, le Client sera engagé pendant toute cette période de deux (2) ans.
 
-Si le Client ne souhaite que résilier tout ou partie des Prestations complémentaires, la résiliation donnera lieu à l’application d’un préavis d’un (1) mois à compter du 1ier jour du mois suivant la demande de résiliation formulée par écrit par le Client.
+Si le Client ne souhaite que résilier tout ou partie des Prestations complémentaires, la résiliation donnera lieu à l’application d’un préavis d’un (1) mois à compter du 1er jour du mois suivant la demande de résiliation formulée par écrit par le Client.
 
 À la suite de la résiliation du Contrat de domiciliation, le Courrier sera retourné à l’expéditeur avec la mention NPAI (N’Habite Pas à l’Adresse Indiquée), ce que reconnait expressément le Client.
 
@@ -2246,36 +2242,36 @@ Le règlement des factures liées au Service partenaire de comptabilité devra i
 
 Les professionnels du secteur bancaire, Partenaires professionnels, détiennent obligatoirement toutes les autorisations nécessaires pour exercer une telle activité.
 
-Conditions particulières applicables à l’Abonnement Assistance juridique
-------------------------------------------------------------------------
+Conditions particulières applicables à l’Abonnement Assistance Legalstart
+-------------------------------------------------------------------------
 
-En complément de la souscription à un autre Service ou un Abonnement, le Client peut souscrire à l’Abonnement Assistance juridique, ci-après l’« **Abonnement Assistance juridique** ».
+En complément de la souscription à un autre Service ou un Abonnement, le Client peut souscrire à l’Abonnement Assistance Legalstart, ci-après l’« **Abonnement Assistance Legalstart** ».
 
-L’Abonnement Assistance juridique permet au Client :
+L’Abonnement Assistance Legalstart permet au Client :
 
 *   d’accéder à de l’information juridique globale notamment en posant des questions juridiques et administratives à des experts de la Société ou de ses Partenaires (_ex : comment gérer ma comptabilité? Comment déclarer mes impôts?_) et
 *   d’accéder aux Documents modélisés.
 
-Dans le cadre de l’Abonnement Assistance juridique, le Client peut poser jusqu’à trois (3) questions par mois aux experts de la Société et/ou de ses Partenaires. Cette question doit être posée dans l’interface dédiée au sein du Compte client du Client. Lesdites questions doivent relever des domaines d’expertise couverts par la Société et tels que détaillés sur le Site. Le Client reconnait que les experts de la Société et/ou de ses partenaires fournissent de l’information juridique globale répondant à la question posée.
+Dans le cadre de l’Abonnement Assistance Legalstart, le Client peut poser jusqu’à trois (3) questions par mois aux experts de la Société et/ou de ses Partenaires. Cette question doit être posée dans l’interface dédiée au sein du Compte client du Client. Lesdites questions doivent relever des domaines d’expertise couverts par la Société et tels que détaillés sur le Site. Le Client reconnait que les experts de la Société et/ou de ses partenaires fournissent de l’information juridique globale répondant à la question posée.
 
-L’Abonnement Assistance juridique est souscrit pour une durée déterminée d’**un (1) mois**, renouvelable par tacite reconduction.
+L’Abonnement Assistance Legalstart est souscrit pour une durée déterminée d’**un (1) mois**, renouvelable par tacite reconduction.
 
-Le Prix de l’Abonnement Assistance juridique est fixé au moment de la souscription de l’autre Service ou Abonnement. Un mois de gratuité peut être proposé au moment de la souscription ; il n’est aucunement automatique.
+Le Prix de l’Abonnement Assistance Legalstart est fixé au moment de la souscription de l’autre Service ou Abonnement. Un mois de gratuité peut être proposé au moment de la souscription ; il n’est aucunement automatique.
 
-Le règlement des factures liées à l’Abonnement Assistance juridique devra intervenir dans les **quinze (15) jours calendaires** suivants leur date d’émission.
+Le règlement des factures liées à l’Abonnement Assistance Legalstart devra intervenir dans les **quinze (15) jours calendaires** suivants leur date d’émission.
 
-Le Client reconnaît que la Société ne lui fournit **aucun conseil juridique.** La Société ne lui garantit, en aucun cas, l’efficacité des informations et Documents modélisés communiqués dans le cadre de l’Abonnement Assistance juridique.
+Le Client reconnaît que la Société ne lui fournit **aucun conseil juridique.** La Société ne lui garantit, en aucun cas, l’efficacité des informations et Documents modélisés communiqués dans le cadre de l’Abonnement Assistance Legalstart.
 
-Les stipulations des Conditions générales, notamment les modalités de paiement, applicables à tous les Services et Abonnements et les Conditions particulières applicables aux Documents modélisés sont applicables dans le cadre de la souscription de l’Abonnement Assistance juridique.
+Les stipulations des Conditions générales, notamment les modalités de paiement, applicables à tous les Services et Abonnements et les Conditions particulières applicables aux Documents modélisés sont applicables dans le cadre de la souscription de l’Abonnement Assistance Legalstart.
 
-Conditions particulières applicables à l’Abonnement Conformité juridique
-------------------------------------------------------------------------
+Conditions particulières applicables à l’Abonnement Zen
+-------------------------------------------------------
 
-En complément ou non de la souscription à un autre Service ou un Abonnement, le Client peut souscrire à l’Abonnement « Conformité juridique », ci-après l’ « **Abonnement Conformité juridique** ».
+En complément ou non de la souscription à un autre Service ou un Abonnement, le Client peut souscrire à l’Abonnement « Zen », ci-après l’ « **Abonnement Zen** ».
 
-Les stipulations des Conditions générales, notamment les modalités de paiement, applicables à tous les Services et Abonnements et les Conditions particulières applicables aux Documents modélisés sont applicables dans le cadre de la souscription de l’Abonnement Conformité juridique.
+Les stipulations des Conditions générales, notamment les modalités de paiement, applicables à tous les Services et Abonnements et les Conditions particulières applicables aux Documents modélisés sont applicables dans le cadre de la souscription de l’Abonnement Zen.
 
-L’Abonnement Conformité juridique permet au Client notamment :
+L’Abonnement Zen permet au Client notamment :
 
 *   Accès à de l’information juridique globale notamment en posant des questions juridiques et administratives pratiques à une équipe d’experts de la Société,
 *   Accès à un coffre-fort virtuel mis à disposition par un Partenaire de la Société aux fins de tenir les registres obligatoires du Client (selon les informations transmises par le Client), la responsabilité de la Société étant limitée ici à de simples actes matériels d’ouverture au coffre-fort virtuel,
@@ -2284,17 +2280,17 @@ L’Abonnement Conformité juridique permet au Client notamment :
 *   Accès, de manière illimitée, à l’intégralité de la bibliothèque de formations et de webinars mise en place par la Société et ses Partenaires et
 *   Accès, de manière illimitée, à l’ensemble des Documents modélisés.
 
-L’Abonnement Conformité juridique est souscrit pour une durée déterminée d’**un (1) an**, renouvelable par tacite reconduction.
+L’Abonnement Zen est souscrit pour une durée déterminée d’**un (1) an**, renouvelable par tacite reconduction.
 
-Le Prix de l’Abonnement Conformité juridique sera fixé au moment de la souscription par le Client audit abonnement.
+Le Prix de l’Abonnement Zen sera fixé au moment de la souscription par le Client audit abonnement.
 
-Le règlement des factures liées à l’Abonnement Conformité juridique devra intervenir dans les **quinze (15) jours calendaires** suivants leur date d’émission.
+Le règlement des factures liées à l’Abonnement Zen devra intervenir dans les **quinze (15) jours calendaires** suivants leur date d’émission.
 
-Le Client reconnaît que la Société ne lui fournit **aucun conseil juridique.** La Société ne lui garantit, en aucun cas, l’efficacité des informations et Documents modélisés communiqués dans le cadre de l’Abonnement Conformité juridique.
+Le Client reconnaît que la Société ne lui fournit **aucun conseil juridique.** La Société ne lui garantit, en aucun cas, l’efficacité des informations et Documents modélisés communiqués dans le cadre de l’Abonnement Zen.
 
-Le Client reconnaît expressément que la souscription à l’Abonnement Conformité juridique n’est pas de nature à attester de la conformité, notamment légale, de son activité et de tous les éléments compris dans ledit abonnement.
+Le Client reconnaît expressément que la souscription à l’Abonnement Zen n’est pas de nature à attester de la conformité, notamment légale, de son activité et de tous les éléments compris dans ledit abonnement.
 
-En outre, **le Client reconnaît que la souscription à l’Abonnement Conformité juridique ne le dispense en aucun cas d’accomplir les démarches nécessaires pour être en conformité avec les lois et réglementations en vigueur.**
+En outre, **le Client reconnaît que la souscription à l’Abonnement Zen ne le dispense en aucun cas d’accomplir les démarches nécessaires pour être en conformité avec les lois et réglementations en vigueur.**
 
 Notes
 -----
