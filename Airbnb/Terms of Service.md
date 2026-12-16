@@ -1618,7 +1618,9 @@ Si vous recevez une invitation à effectuer un paiement en dehors d'Airbnb sans 
 *   Des signes de fraude : par exemple, des demandes de paiement par virement bancaire, par chèque de banque ou par mandat.
 *   Toute demande inhabituelle de paiement en dehors d'Airbnb, y compris de la part d'une personne prétendant représenter la plateforme.
 
-Est-ce que cela vous a été utile ?
+Cet article vous a-t-il été utile ?
+
+OuiNon
 
 - - -
 
