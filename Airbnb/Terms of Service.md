@@ -1547,7 +1547,9 @@ For service reservations, we typically charge a single 15% service fee, with a m
 
 We reserve the right to change our service fees at any time, and any changes will be made in accordance with our [Terms of Service](https://www.airbnb.fr/help/article/2908).
 
-Est-ce que cela vous a été utile ?
+Cet article vous a-t-il été utile ?
+
+OuiNon
 
 - - -
 
