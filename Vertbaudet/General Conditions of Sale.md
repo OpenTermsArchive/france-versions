@@ -208,7 +208,7 @@ PrixPetit Produit
 | --- |
 | Offert |
 | Gratuit dès 29€ d’achats  <br>Sinon 3,99€ |
-| Gratuit dès 59€ d’achats  <br>Sinon 5,99€ |
+| Gratuit dès 69€ d’achats  <br>Sinon 6,99€ |
 | A partir de 7,99€ |
 
 Produit encombrant  
@@ -224,7 +224,7 @@ signalé par  ![](https://media.vertbaudet.fr/medias/44/0/26809/1304986041/volu
 |     |
 | --- |
 | Gratuit dès 49€ d’achats  <br>Sinon 4,99€ |
-| Gratuit dès 79€ d’achats  <br>Sinon 6,99€ |
+| Gratuit dès 89€ d’achats  <br>Sinon 6,99€ |
 | A partir de 7,99€ |
 
 Produit très encombrant  
@@ -239,9 +239,9 @@ signalé par  ![](https://media.vertbaudet.fr/medias/44/0/26809/1304986041/volu
 
 |     |
 | --- |
-| A partir de 29,99€ |
+| A partir de 34,99€ |
 | A partir de 49,99€ |
-| A partir de 19,99€ |
+| A partir de 24,99€ |
 
 **Tarif en vigueur au 23/06/2026, susceptible de modification.**
 
@@ -477,7 +477,7 @@ Pour toute question relative à la norme Européenne REACH, veuillez nous contac
 
 ### 10.3 Consignes de tri
 
-![https://media.vertbaudet.fr/medias/44/0/46168/670598497/triman.png](https://media.vertbaudet.fr/medias/44/0/26809/1304986041/volumineux.png "https://media.vertbaudet.fr/medias/44/0/46168/670598497/triman.png") En fonction des catégories de produit, des consignes de tri permettent d’orienter le consommateur vers la fin de vie la plus adaptée. Elles sont apposées sur l’ensemble des Produits de consommation qui sont collectés par des éco-organismes et dont la « recyclabilité » est assurée. Les catégories de produit concernées sont les catalogues papiers, prospectus commerciaux, les équipements d’ameublements, les jouets, les équipements électriques et électroniques, les piles et accumulateurs, les textiles ou encore les chaussures. Ils doivent donc être triés par vos soins. La consigne de tri peut figurer sur les Produits ou sur l’emballage, la notice ou tout autre support y compris dématérialisé.
+![https://media.vertbaudet.fr/medias/44/0/66908/1030793276/triman.png](https://media.vertbaudet.fr/medias/44/0/26809/1304986041/volumineux.png "https://media.vertbaudet.fr/medias/44/0/66908/1030793276/triman.png") En fonction des catégories de produit, des consignes de tri permettent d’orienter le consommateur vers la fin de vie la plus adaptée. Elles sont apposées sur l’ensemble des Produits de consommation qui sont collectés par des éco-organismes et dont la « recyclabilité » est assurée. Les catégories de produit concernées sont les catalogues papiers, prospectus commerciaux, les équipements d’ameublements, les jouets, les équipements électriques et électroniques, les piles et accumulateurs, les textiles ou encore les chaussures. Ils doivent donc être triés par vos soins. La consigne de tri peut figurer sur les Produits ou sur l’emballage, la notice ou tout autre support y compris dématérialisé.
 
 ### 10.4 Identifiants uniques
 
