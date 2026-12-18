@@ -1,12 +1,12 @@
-Terms of Service
-================
+**Terms of Service**
+--------------------
 
-Last Modified: May 1, 2026
+_Last Modified: May 1, 2026_
 
 Acceptance of the Terms of Service
 ----------------------------------
 
-By accessing, using or visiting [www.redtube.com](https://fr.redtube.com/) (“**we**”, “**us**”, “**our**” or this “**Website**”), any of its Content, functionalities and services, you signify your agreement to these Terms of Service including policies and related guidelines (for instance, Child Sexual Abuse Material Policy and Non-Consensual Content Policy) (collectively “**Terms of Service**”), and our [Privacy Notice](https://fr.redtube.com/info/privacy) and incorporated herein by reference.
+By accessing, using or visiting [www.redtube.com](https://www.redtube.com/) (“**we**”, “**us**”, “**our**” or this “**Website**”), any of its Content, functionalities and services, you signify your agreement to these Terms of Service including policies and related guidelines (for instance, Child Sexual Abuse Material Policy and Non-Consensual Content Policy) (collectively “**Terms of Service**”), and our [Privacy Notice](https://fr.redtube.com/info/privacy) and incorporated herein by reference.
 
 You may terminate these Terms of Service at any time by deleting your account and refraining from further use of our services.
 
@@ -16,7 +16,7 @@ These Terms of Service apply to all users, registered or unregistered, including
 
 “**Content Partners**” means users of this Website who have joined the [Pornhub Content Partner Program](https://www.pornhub.com/partners/cpp) and who may use their Pornhub Content Partner Program account to access this Website as a registered Content Partner.
 
-“**Models**” means users of this Website who have joined our [Pornhub Model Partner Program](https://www.pornhub.com/partners/models) and who may use their [Pornhub Model Partner Program](https://www.pornhub.com/partners/models) account to access this Website as a registered Model and are subject to its terms and this Terms of Service.
+“**Models**” means users of this Website who have joined our [Pornhub Model Partner Program](https://www.pornhub.com/partners/models) and who may use their Pornhub Model Partner Program account to access this Website as a registered Model and are subject to its terms and this Terms of Service.
 
 If you do not agree to any of these Terms of Service or our [Privacy Notice](https://fr.redtube.com/info/privacy), please do not access or use this Website.
 
@@ -28,14 +28,16 @@ Ability to Accept Terms of Service
 You affirm that:
 
 *   You are at least eighteen (18) years of age or the age of majority in the jurisdiction you are accessing and/or using this Website from and are fully able and competent to enter into the terms, conditions, obligations, affirmations, representations, and warranties set forth in these Terms of Service, and to abide by and comply with these Terms of Service. **If you are under eighteen (18) years of age or the applicable age of majority, please do not use this Website.**
+    
 *   You also represent that the jurisdiction from which you access this Website does not prohibit the receiving or viewing of sexually explicit Content.
+    
 
 Whether you are a registered or unregistered User, we may require that you provide us and/or our third-party age verification service providers with information which will help us determine that you are over the age of majority required to have access to this Website and to view its Contents. For more information on how this information is processed, please review our [Privacy Notice](https://fr.redtube.com/info/privacy). Failure to, when required, provide us and/or our third-party age verification service providers with information which will help us determine that you are over the age of majority required to have access to this Website and to view its Contents will lead to the termination or suspension of your access rights to all or part of this Website.
 
 Changes to the Terms of Service
 -------------------------------
 
-We may amend these Terms of Service, found at [/info/terms](https://fr.redtube.com/info/terms) , from time to time. If you do, we will give you reasonable, advance notice, in a transparent manner, in text form, for example via a pop-up notification on the Website when logging on to your account, or via e-mail. Unless otherwise communicated by us, you will be deemed to have agreed to the changes unless you notify us, in writing and before the proposed effective date of the changes, that you do not agree. If you do not agree to the changes, you may no longer use our Website after the proposed changes come into effect. In this case, either you or we can terminate these Terms of Service with immediate effect.
+We may amend these Terms of Service, found at [https://www.redtube.com/info/terms](https://fr.redtube.com/info/terms), from time to time. If you do, we will give you reasonable, advance notice, in a transparent manner, in text form, for example via a pop-up notification on the Website when logging on to your account, or via e-mail. Unless otherwise communicated by us, you will be deemed to have agreed to the changes unless you notify us, in writing and before the proposed effective date of the changes, that you do not agree. If you do not agree to the changes, you may no longer use our Website after the proposed changes come into effect. In this case, either you or we can terminate these Terms of Service with immediate effect.
 
 Each updated version of this Terms of Service supersedes any prior versions as of the 'Last Modified' date found at the top, and any prior version(s) shall have no continuing legal effect.
 
@@ -59,7 +61,7 @@ By using and registering as a User on this Website, you expressly and specifical
 
 In accordance with Articles 11 and 12 of Regulation (EU) 2022/2065 (the “**Digital Services Act**” or “**DSA**”), by registering as a User on this Website (and by using the same), you expressly and specifically consent to receiving electronic communications from us relating to your account. We provide multiple contact options in compliance with the DSA, which you can use for communications on topics specific to the DSA: you can reach us via email at [dsa@redtube.com](mailto:dsa@redtube.com), through our [webform](https://fr.redtube.com/info/support), or by mailing us at Aylo Freesites Ltd, Block 1, 195-197 Old Nicosia-Limassol Road, Dali Industrial Zone, 2540, Nicosia, Cyprus.
 
-For any removal orders pursuant to Regulation (EU) 2021/784 (the "Terrorist Content Online Regulation" or "TCO"), [designated competent EU authorities](https://home-affairs.ec.europa.eu/policies/internal-security/counter-terrorism-and-radicalisation/prevention-radicalisation/terrorist-content-online/list-national-competent-authority-authorities-and-contact-points_en) can complete our [removal form](https://fr.redtube.com/info/content_removal). After submission of this form, you will receive further instructions by e-mail, which you may respond to with a removal order. For such removal orders, please use the template provided in Annex I of the TCO and conduct all communication in either English or Greek.
+For any removal orders pursuant to Regulation (EU) 2021/784 (the **"Terrorist Content Online Regulation"** or **"TCO"**), [designated competent EU authorities](https://home-affairs.ec.europa.eu/policies/internal-security/counter-terrorism-and-radicalisation/prevention-radicalisation/terrorist-content-online/list-national-competent-authority-authorities-and-contact-points_en) can complete our [removal form](https://www.redtube.com/tco-removal). After submission of this form, you will receive further instructions by e-mail, which you may respond to with a removal order. For such removal orders, please use the template provided in [Annex I of the TCO](https://eur-lex.europa.eu/eli/reg/2021/784#:~:text=p.%20385\).-,ANNEX%20I,-REMOVAL%20ORDER) and conduct all communication in either English or Greek.
 
 Accessing this Website and Account Security
 -------------------------------------------
@@ -73,7 +75,9 @@ Where such restriction is required, we reserve the right to take measures to pre
 You are responsible for:
 
 *   making all arrangements necessary for you to have access to this Website, and
+    
 *   ensuring that all persons who access this Website through your internet connection are aware of these Terms of Service and comply with them.
+    
 
 To access this Website or some of the resources it offers, you may be asked to provide certain registration details or other information. To know more about the information required to use this Website to upload Content, please refer to the Sections entitled "Rules Applicable to All Content and Uploaders on this Website", "Rules Applicable to Content Partners" and "Rules Applicable to Models", as well as the [Privacy Notice](https://fr.redtube.com/info/privacy). It is a condition of your use of this Website that all the information you provide on this Website is correct, current, and complete. You agree that all information you provide to register with this Website or otherwise, including but not limited to through the use of any interactive features on this Website, is governed by our [Privacy Notice](https://fr.redtube.com/info/privacy), and you consent to all actions we take with respect to your information consistent with our [Privacy Notice](https://fr.redtube.com/info/privacy).
 
@@ -110,12 +114,19 @@ To upload Content to this Website, you must be either a Content Partner or a Mod
 You represent and warrant that with respect to all Content you will upload on this Website:
 
 1.  the Content does not contravene to any applicable laws and does not subject this Website to any claims, demands, lawsuits, regulatory actions or any actual, potential or risk of liability, or any threats thereof;
+    
 2.  you own the rights to use the Content on this Website and that the Content does not infringe on the rights (including intellectual property rights) of a third party and, that you have obtained the consent and release for every individual appearing in your Content, including the right for you to use and upload the Content on this Website;
+    
 3.  with respect to the Content, you, or the producer of the Content, have collected and maintained the records required under 18 U.S.C. § 2257 et. seq., as modified from time to time in compliance with the rules and regulations set forth in 28 C.F.R. § 75 et. seq., as modified from time to time, and any other applicable records keeping or age verification laws;
+    
 4.  that Content Partner affirms that no individual appearing in the Content has been convicted of crimes relating to sexual assault, sexual exploitation of a minor, trafficking, and other related criminal offences;
+    
 5.  the Content may be used for training purposes;
+    
 6.  the Content is not a duplicate of another piece of Content uploaded by you or anyone else;
-7.  the Content complies with this Website’s Terms of Service and our Privacy Notice.
+    
+7.  the Content complies with this Website’s [Terms of Service](https://fr.redtube.com/info/terms), and our [Privacy Notice](https://fr.redtube.com/info/privacy).
+    
 
 Failure to comply with these Terms of Service or any related contracts you will enter into with us, or should we determine that any of the statements above is untrue, or not complied with, we may, in our sole discretion, refuse to include the Content or any part thereof or any references to such Content on this Website, remove the Content in question from this Website, forfeit all accrued or pending earnings, cancel all current or pending payouts, terminate your account and take any measures necessary to minimize or eliminate any liability.
 
@@ -124,17 +135,23 @@ Online Safety Act - Rules Applicable to Australian Users
 
 For the purposes of this section:
 
-*   "Class 1A Material" shall mean any material, by any medium, that depicts, or otherwise contains child sexual exploitation/child sexual abuse, extreme crime and/or violence, or material that is in support of terror and/or acts of terror.
-*   "Class 1B Material" shall mean any material that depicts or otherwise contains crime and/or violence (but not extreme drug or violence), or drug-related material.
+*   **"Class 1A Material"** shall mean any material, by any medium, that depicts, or otherwise contains child sexual exploitation/child sexual abuse, extreme crime and/or violence, or material that is in support of terror and/or acts of terror.
+    
+*   **"Class 1B Material"** shall mean any material that depicts or otherwise contains crime and/or violence (but not extreme drug or violence), or drug-related material.
+    
 
 Class 1A Material and Class 1B Material may hereinafter collectively be referred to as “Illicit Material”.
 
-Per the provisions of the Online Safety Act (2021) (the “OSA”) Content Partners and Models hereby must ensure and subsequently warrants that:
+Per the provisions of the Online Safety Act (2021) (the **"OSA"**) Content Partners and Models hereby must ensure and subsequently warrants that:
 
 *   The Content uploaded or attempted to be uploaded to this Website is in adherence to our Terms described herein.
+    
 *   Any audiovisual content uploaded or attempted to be uploaded to this Website does not contain Illicit Material.
+    
 *   Content Partners and Models reserves the right to and shall take any action it deems necessary in order to limit, prevent, remove, or otherwise moderate any content which infringes the provisions of this section and/or any other, applicable terms. Content Partners and Models shall also ensure, to the extent possible, that you comply with the provisions of this section.
+    
 *   We have a zero-tolerance policy towards the solicitation, access, generation, distribution, or storage of any content that involves the depiction of children or features Class 1A Material in any capacity. All child sexual exploitation/abuse material that we identify or are made aware of will result in the immediate removal of the content in question as well as the immediate removal of its uploader from this Website. Without prejudice to all other rights reserved for action against the above (including account suspension, removal of infringing content etc.), we report all cases of apparent child sexual exploitation/abuse material to the National Center for Missing and Exploited Children.
+    
 
 Obligation to comply with Records Keeping Requirements under 18 U.S.C. §2257
 ----------------------------------------------------------------------------
@@ -206,7 +223,7 @@ Content is provided to you AS IS. You may access Content for your information an
 Prohibited Uses and Reporting
 -----------------------------
 
-If you see any Content you suspect violates applicable law, third party rights, or these Terms of Service, please report such Content to us, using the electronic form available at [https://www.redtube.com/content\_removal](https://fr.redtube.com/info/content_removal), or the “**Flag This Video**” button available below each piece of content. Further, the Website does not permit any form of revenge porn, blackmail, or intimidation, and such violations may also be reported using the content removal link herein.
+If you see any Content you suspect violates applicable law, third party rights, or these Terms of Service, please report such Content to us, using the electronic form available at [https://www.redtube.com/info/content\_removal](https://fr.redtube.com/info/content_removal), or the “**Flag This Video**” button available below each piece of content. Further, the Website does not permit any form of revenge porn, blackmail, or intimidation, and such violations may also be reported using the content removal link herein.
 
 We will give due priority to reports submitted by our Trusted Flaggers, who have been granted this status by the Digital Services Coordinator of the relevant Member State of the European Union. In addition, Non-Governmental Organizations and Statutory Offices can also join the Pornhub Trusted Flagger Program.
 
@@ -215,41 +232,74 @@ You agree that you will not use or attempt to use any method, device, software, 
 In addition to the general restrictions above, the following restrictions and conditions apply specifically to your use of Content. Any determination regarding breach of any of the following is final. Please review the following list of prohibited uses carefully before using this Website. Specifically, you agree not to use any of this Website to:
 
 *   violate any law or encourage or provide instructions to another to do so;
+    
 *   act in a manner that negatively affects other Users’ ability to use this Website, including without limitation by engaging in conduct that is harmful, threatening, abusive, inflammatory, intimidating, violent or encouraging of violence to people or animals, harassing, stalking, invasive of another’s privacy, or racially, ethnically, or otherwise objectionable;
+    
 *   provide or allow access or viewing to or by, or engage and/or interact with, any person who has not yet reached at least eighteen (18) years of age, or older in any other location in which eighteen (18) is not the minimum age of majority in the applicable jurisdiction;
+    
 *   post any Content that depicts any person under 18 years of age (or older in any other location in which 18 is not the minimum age of majority) whether real, simulated or animated;
+    
 *   post any Content for which you have not maintained written documentation sufficient to confirm that all subjects of your posts are, in fact, over eighteen (18) years of age, or older in any other location in which eighteen (18) is not the minimum age of majority in the applicable jurisdiction at the time the Content was created post any Content depicting whether actual, realistically portrayed and/or simulated, or animated underage sexual activity, non-consensual sexual activity, revenge porn, blackmail, intimidation, snuff, torture, death, violence, incest, racial slurs, or hate speech, (either orally or via the written word);
+    
 *   post any Content that contains falsehoods or misrepresentations that could damage this Website or any third party;
+    
 *   post any Content that is obscene, illegal, unlawful, fraudulent, defamatory, libelous, harassing, hateful, racially or ethnically offensive, or encourages conduct that would be considered a criminal offense, give rise to civil liability, violate any law, or is otherwise inappropriate;
+    
 *   post any Content containing unsolicited or unauthorized advertising, promotional materials, spam, junk mail, chain letters, pyramid schemes, or any other form of unauthorized solicitation;
+    
 *   post any Content containing sweepstakes, contests, or lotteries, or otherwise related to gambling;
+    
 *   post any Content containing copyrighted materials, or materials protected by other intellectual property laws, that you do not own or for which you have not obtained all necessary written permissions and releases;
+    
 *   post any Content which impersonates another person or falsely states or otherwise misrepresents your affiliation with a person;
+    
 *   use this Website (or post any Content that) in any way that promotes or facilitates prostitution, solicitation of prostitution, human trafficking, or sex trafficking;
+    
 *   use this Website to arrange any in-person meetings for purposes of sexual activity for hire or consideration;
-*   request or offer content for monetary, or any other form of compensation, via any means including, but not limited to, through commenting, or private messaging;
+    
+*   request or offer content for monetary, or any other form of compensation, via any means including, but not limited to, through commenting, or private messaging;  
+     
 *   deploy programs, software, or applications designed to interrupt, destroy or limit the functionality of any computer software or hardware or telecommunications equipment, including by engaging in any denial-of-service attack or similar conduct;
+    
 *   deploy or use programs, software or applications designed to harm, interfere with the operation of, or access in an unauthorized manner, services, networks, servers, or other infrastructure;
+    
 *   exceed your authorized access to any portion of this Website;
+    
 *   remove, delete, alter, circumvent, avoid, or bypass any digital rights management technology, encryption or security tools used anywhere on this Website or in connection with our services;
+    
 *   remove, delete, alter, circumvent, avoid, or bypass any age verification processes, technologies or security tools used anywhere on this Website or in connection with our services;
+    
 *   collect or store personal data about anyone or use, post or make unauthorized use of anyone else's information, image, likeness, or Content;
+    
 *   alter or modify without permission any part of this Website or its Content, including ads;
+    
 *   obtain or attempt to access or otherwise obtain any Content or information through any means not intentionally made available or provided for through this Website;
+    
 *   exploit errors in design, features which are not documented, and/or bugs to gain access that would otherwise not be available.
+    
 
 Additionally, you agree not to:
 
 *   use this Website in any manner that could disable, overburden, damage, or impair the site or interfere with any other party’s use of this Website, including their ability to engage in real time activities through this Website;
+    
 *   use any robot, spider, or other automatic device, process, or means to access this Website for any purpose, including monitoring or copying any of the material on this Website without our prior written consent;
+    
 *   use any manual process to download, monitor or copy any of the material on this Website or for any other unauthorized purpose;
+    
 *   use any information obtained from or through this Website to block or interfere with the display of any advertising on this Website, or for the purpose of implementing, modifying or updating any software or filter lists that block or interfere with the display of any advertising on this Website;
+    
 *   use any device, bots, scripts, software, or routine that interferes with the proper working of this Website or that shortcut or alter Website functions to run or appear in ways that are not intended by this Website’s design;
+    
 *   introduce or upload any viruses, trojan horses, worms, logic bombs, time bombs, cancelbots, corrupted files or any other similar software, program, or material which is malicious or technologically harmful or that that may damage the operation of another’s property or of this Website’s or our services;
+    
 *   attempt to gain unauthorized access to, interfere with, damage, or disrupt any parts of this Website, the server on which this Website are stored, or any server, computer, or database connected to this Website;
+    
 *   remove any copyright or other proprietary notices from our Website or any of the materials contained therein;
+    
 *   remove any copyright or other proprietary notices from our Website or any of the materials contained therein;
+    
 *   otherwise attempt to interfere with the proper working of this Website.
+    
 
 Monitoring and Enforcement; Termination
 ---------------------------------------
@@ -257,17 +307,26 @@ Monitoring and Enforcement; Termination
 We have the right but not the obligation to take any of the following actions, including pursuant to when we detect, or are notified of, any activity or Content uploaded to the Website that infringes applicable laws, rights of third parties, or these Terms of Service. When deciding on appropriate action, we consider all relevant factors such as the frequency, severity, and impact of a violation, as well as any measures previously imposed on an infringer:
 
 *   Issue a written warning to the infringer. Before we temporarily or permanently suspend an infringer’s access to our services following provision of manifestly illegal Content or action by such infringer we may issue a warning to the infringer, provided such warning would not conflict with the purposes of the moderation decision. Examples of misuse that may be sanctioned with a suspension or termination include, but are not limited to, the frequent uploading of Content that violates applicable law, third party rights, or these Terms of Service, or the uploading of Content that manifestly and severely violates applicable law, third party rights, or these Terms of Service, such as Child Sexual Abuse Material or revenge porn.
+    
 *   Restrict the visibility or other accessibility of Content.
+    
 *   Restrict the access of, suspend, or terminate a User’s account.
+    
 *   Restricting, suspending, or otherwise terminating a Content Partner or Model’s ability to monetize their Content.
+    
 *   Restricting, suspending, or withholding earnings and payouts.
+    
 *   Report the infringer to law enforcement authorities.
+    
 
 We may also:
 
 *   remove or refuse to post any Content you submit or contribute to this Website for any or no reason in our sole discretion, including, without limitation, if any information or documentation provided by you is inadequate, incomplete, or inaccurate or does not allow us to assess and confirm your identity.
+    
 *   monitor any communication occurring on or through this Website to confirm compliance with these Terms of Service, the security of this Website, or any legal obligation;
+    
 *   take appropriate legal action, including without limitation, referral to law enforcement, for any illegal or unauthorized use of this Website.
+    
 
 If we have reason to believe that Content violates any applicable law, third party right, or these Terms of Service, we may take appropriate interim actions (as described herein), to prevent potential harm to our further investigation. In deciding on the appropriate and proportionate course of action, we will give due consideration to the legitimate interests of the impacted User, any other potentially affected rights holders, and our own legitimate interests. In particular, we will assess the nature of the Content concerned, the gravity of the respective violation or illegality, and any indications on whether or not the Content contributor was at fault. In case an investigation was prompted following report by a User, we will also consider the explanatory information and evidence provided by such User and, if available, the reporting User’s submission history.
 
@@ -293,8 +352,11 @@ In either case, the deadline for submission of a complaint is six (6) months aft
 We handle complaints in a timely, non-discriminatory, diligent, and objective manner. We may reverse previous decisions if a complaint sufficiently demonstrates that:
 
 *   The Content to which our decision related did not in fact violate applicable law, third party rights, or these Terms of Service.
+    
 *   Our prior decision to not act on a notice was unjustified.
+    
 *   Our prior decision was unjustified or disproportionate in any other manner.
+    
 
 Abuse of Reporting and/or Complaint Handling System
 ---------------------------------------------------
@@ -302,7 +364,9 @@ Abuse of Reporting and/or Complaint Handling System
 We may suspend your access to our reporting and internal complaint-handling systems for a reasonable period of time if you frequently submit notices or complaints that are manifestly unfounded. Prior to such suspension we may issue a warning, provided that this does not conflict with the purpose of the suspension or with other, appropriate measures that may be applied. When deciding on the suspension, we consider factors such as the frequency, severity, and impact of your violation(s), as well as any prior measures imposed. Examples of misuse of our reporting and/or complaint-handling system that may be subject to suspension include, but are not limited to:
 
 *   Frequently submitting multiple, identical, and unfounded notices or complaints.
-*   Frequently submitting notices or complaints that are obviously unfounded
+    
+*   Frequently submitting notices or complaints that are obviously unfounded.
+    
 
 Account Termination Policy
 --------------------------
@@ -407,11 +471,17 @@ You may link to this Website, provided you do so in a way that is fair and legal
 This Website may provide certain social media features that enable you to:
 
 *   link from your own or certain third-party websites to certain Content on this Website;
+    
 *   send emails or other communications with certain Content, or links to certain Content, on this Website;
+    
 *   cause limited portions of Content on this Website to be displayed or appear to be displayed on your own or certain third-party websites.
+    
 *   You may use these features solely as they are provided by us and solely with respect to the Content they are displayed with and otherwise in accordance with any additional terms and conditions we provide with respect to such features. Subject to the foregoing, you must not:
+    
 *   cause this Website or portions of this Website to be displayed, or appear to be displayed by, for example, framing, deep linking or in-line linking, on any other site,
+    
 *   otherwise take any action with respect to the materials on this Website that is inconsistent with any other provision of these Terms of Service.
+    
 
 The sites from which you are linking, or on which you make certain Content accessible, must comply in all respects with the Content standards set out in these Terms of Service.
 
@@ -452,7 +522,7 @@ IN NO EVENT SHALL THE WEBSITE, ITS OFFICERS, DIRECTORS, OR EMPLOYEES BE LIABLE T
 
 YOU SPECIFICALLY ACKNOWLEDGE THAT THIS WEBSITE OFFICERS, DIRECTORS, EMPLOYEES, SHALL NOT BE LIABLE FOR CONTENT OR FOR THE DEFAMATORY, OFFENSIVE, OR ILLEGAL CONDUCT OF ANY THIRD PARTY, AND THAT THE RISK OF HARM OR DAMAGE FROM THE FOREGOING RESTS ENTIRELY WITH YOU.
 
-YOU FURTHER ACKNOWLEDGE THAT ANY CONTENT UPLOADED TO THIS WEBSITE MAY BE VIEWED, DOWNLOADED, SHARED, AND DISTRIBUTED - POTENTIALLY IN VIOLATION OF YOUR RIGHTS OR THESE TERMS OF SERVICE AND THAT YOU SOLELY ASSUME SUCH RISKS AS A MATERIAL PART OF THESE TERMS OF SERVICE.
+YOU FURTHER ACKNOWLEDGE THAT ANY CONTENT UPLOADED TO THIS WEBSITE MAY BE VIEWED, DOWNLOADED, SHARED, AND DISTRIBUTED – POTENTIALLY IN VIOLATION OF YOUR RIGHTS OR THESE TERMS OF SERVICE AND THAT YOU SOLELY ASSUME SUCH RISKS AS A MATERIAL PART OF THESE TERMS OF SERVICE.
 
 YOU AGREE NOT TO FILE ANY ARBITRATION CLAIM, LAWSUIT OR PROCEEDING INCONSISTENT WITH THE FOREGOING LIABILITY LIMITATIONS.
 
@@ -502,14 +572,16 @@ Arbitration Agreement & Waiver of Certain Rights (EU)
 
 This section shall only apply to Users located in the European Union.
 
-We cooperate with out-of-court dispute settlement bodies (“**Dispute Settlement Bodies**”) that have been certified in accordance with Art. 21(3) of the DSA. The European Commission publishes a list of these bodies.
+We cooperate with out-of-court dispute settlement bodies (“**Dispute Settlement Bodies**”) that have been certified in accordance with Art. 21(3) of the DSA. [The European Commission publishes a list of these bodies](https://digital-strategy.ec.europa.eu/en/policies/dsa-out-court-dispute-settlement).
 
 If you have your place of establishment or are located in the European Union, you have the right to select a Dispute Settlement Body to assist in resolving disputes relating to decisions previously taken by us regarding Content uploaded by you, or notices you submitted to us. This includes cases in which complaints have remained unresolved by our internal complaint-handling system, as described in section “Complaint Handling Procedure”.
 
 We reserve the right to refuse to cooperate with your selected Dispute Settlement Body if:
 
 *   A dispute has already been resolved or is already subject to an ongoing procedure before a competent court of relevant jurisdiction, or before another Dispute Settlement Body.
+    
 *   The Dispute Settlement Body has been contacted after the six-month period from notification to you of our decision has lapsed, and you have not previously filed a complaint through our internal complaint-handling system over a particular issue.
+    
 
 Any decisions taken by Dispute Settlement Bodies shall not be binding on either you or us.
 
