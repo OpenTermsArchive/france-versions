@@ -221,7 +221,7 @@ Vous aurez peut-être la possibilité de créer en compte en utilisant les infor
 
 À l'exception du service [Trainline for Business](#add), vous acceptez de ne faire qu'une utilisation personnelle de notre service de réservation et vous ne réserverez des billets qu'en votre nom ou pour une personne qui vous a donné la permission de le faire. Vous acceptez aussi de payer avec une carte qui vous appartient (en d'autres termes, dont vous êtes le titulaire) ou que vous avez le droit d'utiliser si celle-ci ne vous appartient pas.
 
-Il est important que l'adresse e-mail que vous nous communiquez soit correcte, car nous l'utiliserons pour vous envoyer vos confirmations de billets et d'autres informations importantes liées à votre voyage – merci de ne pas nous indiquer de fausses adresses du type [adresse.bidon@bidule.com](mailto:fake.email@junk.com). Veuillez vérifier que nos e-mails ne sont pas bloqués par votre fournisseur d'accès Internet ou transférés vers votre dossier Spam.
+Il est important que l'adresse e-mail que vous nous communiquez soit correcte, car nous l'utiliserons pour vous envoyer vos confirmations de billets et d'autres informations importantes liées à votre voyage – merci de ne pas nous indiquer de fausses adresses du type _adresse.bidon@bidule.com_. Veuillez vérifier que nos e-mails ne sont pas bloqués par votre fournisseur d'accès Internet ou transférés vers votre dossier Spam.
 
 Nous nous réservons le droit de désactiver un compte, ou toute fonctionnalité du compte, à tout moment et sans notification préalable, si nous pensons qu'il y a pu avoir utilisation abusive de votre part, y compris si nous soupçonnons une activité frauduleuse.
 
@@ -246,7 +246,7 @@ Vous pourrez trouver des informations d'ordre plus général sur les différents
 
 [Voyage en train en Europe](https://www.thetrainline.com/fr/trains/europe#train-tickets)  
 
-[Bus en Europe](https://www.thetrainline.com/buses/europe)
+[Bus en Europe](https://www.thetrainline.com/fr/bus/europe)
 
 **Trajets en Union européenne : réservations combinées**
 
@@ -473,7 +473,7 @@ Veuillez consulter notre [FAQ](https://support.thetrainline.com/fr/support/solut
 
 En fonction de votre transporteur et du type de billet, vous pourrez soit annuler votre billet et obtenir un remboursement soit le modifier. Nous indiquerons les conditions principales avant que vous ne sélectionniez vos billets, mais il est important de consulter directement les conditions générales du transporteur.
 
-En plus de vous acquitter de toute différence de prix éventuelle entre le nouveau billet et l'ancien, il se peut que vous deviez payer [des frais](https://support.thetrainline.com/en/support/solutions/articles/78000000472-fees) pour l'échange, l'annulation ou le remboursement de votre billet. Ces frais sont parfois fixés par les transporteurs et seront détaillés dans notre service de réservation ainsi que dans leurs conditions générales.
+En plus de vous acquitter de toute différence de prix éventuelle entre le nouveau billet et l'ancien, il se peut que vous deviez payer [des frais](https://support.thetrainline.com/hc/fr/articles/5186714306591-Les-frais-de-r%C3%A9servation) pour l'échange, l'annulation ou le remboursement de votre billet. Ces frais sont parfois fixés par les transporteurs et seront détaillés dans notre service de réservation ainsi que dans leurs conditions générales.
 
 Les remboursements n'incluent pas les frais de réservation. Cela signifie que si vous avez payé des frais de réservation lorsque vous avez réservé votre billet et que vous demandez le remboursement de celui-ci, les frais ne seront pas remboursés.
 
@@ -743,7 +743,7 @@ Pour résumer :
 
 Notez que le programme « Parrainer un ami » (y compris le montant de la réduction et la date d'expiration du Code Promo) peut varier en fonction d'une part du territoire, et d'autre part dans le temps. Afin d'être éligible au programme « Parrainer un ami », chaque ami que vous parrainez (en tant que Parrain) doit être un nouveau client de Trainline, être âgé de plus de 18 ans et résider dans un territoire où le programme est disponible.
 
-Veuillez consulter l'intégralité des [conditions générales d'utilisation du programme « Parrainer un ami »](https://trainline.mention-me.com/me/terms/154557/bpsweqst) sur le site Web Mention Me :
+Veuillez consulter l'intégralité des [conditions générales d'utilisation du programme « Parrainer un ami »](https://trainline.mention-me.com/me/terms/173364/bhnnczmt) sur le site Web Mention Me :
 
 Pour la France, [consultez](https://trainline.mention-me.com/me/terms/155804/unbtkboo) [Modalités de cette offre Trainline](https://trainline.mention-me.com/me/terms/155804/unbtkboo).
 
