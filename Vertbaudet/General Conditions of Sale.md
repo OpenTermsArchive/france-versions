@@ -174,7 +174,7 @@ A noter qu'il vous faudra obligatoirement présenter une pièce d'identité lors
 
 *   **En Points Relais® :**
 
-Pour en bénéficier, il vous suffit de commander sur le Site. Une liste de Points Relais® vous sera alors proposée. Pour connaître votre Point Relais® le plus proche, [cliquez ici](https://www.vertbaudet.fr/Views/SuiviCommande/RelaisColis.aspx) ou appelez le 03.20.760.760 (coût d’un appel local depuis un poste fixe). Le colis reste à disposition pendant sept (7) jours. Passé ce délai, il sera retourné à vertbaudet.  
+Pour en bénéficier, il vous suffit de commander sur le Site. Une liste de Points Relais® vous sera alors proposée. Pour connaître votre Point Relais® le plus proche, [cliquez ici](https://www.vertbaudet.fr/Views/SuiviCommande/RelaisColis.aspx) ou appelez le 03.20.760.760 (coût d’un appel local depuis un poste fixe). Le colis reste à disposition pendant cinq (5) jours. Passé ce délai, il sera retourné à vertbaudet.  
 Offre valable hors articles signalés par un ![](https://media.vertbaudet.fr/medias/44/0/26809/1304986041/volumineux.png) et certains Produits signalés par un ![](https://media.vertbaudet.fr/medias/44/0/26809/1304986041/volumineux.png)
 
 *   **En livraison à domicile : livré chez vous ou à une autre adresse: sous réserve de disponibilité du service**
@@ -267,20 +267,7 @@ Vous disposez de 14 jours à compter de la réception du dernier colis de votre 
 
 ### Exercice du droit de rétractation en ligne
 
-À compter du 19 juin 2026, vous pouvez exercer votre droit de rétractation directement en ligne via la fonctionnalité de rétractation disponible dans votre espace client, identifiée par la mention « Exercer une rétractation ». Cette fonctionnalité est accessible gratuitement pendant toute la durée du délai de rétractation. Elle vous permet de soumettre une déclaration de rétractation en ligne en renseignant votre nom et prénom, les informations permettant d'identifier votre commande, ainsi que le moyen électronique par lequel vous souhaitez recevoir l'accusé de réception. La déclaration est soumise via la fonctionnalité de confirmation identifiée par la mention « Valider la rétractation ». Un accusé de réception mentionnant le contenu de votre déclaration ainsi que la date et l'heure de son envoi vous sera adressé sur support durable dans un délai raisonnable
-
-MODELE DE FORMULAIRE DE RETRACTATION
-
-(Veuillez compléter et renvoyer le présent formulaire uniquement si vous souhaitez vous rétracter du contrat)
-
-A l'attention de VERTBAUDET, 36 avenue Alfred Lefrançois - 59200 TOURCOING - France, [contactclient@vertbaudet.com](https://www.vertbaudet.fr/page/contactclient@vertbaudet.com)  
-Je/nous (\*) vous notifie/notifions (\*) par la présente ma/notre (\*) rétractation du contrat portant sur la vente du bien ci-dessous :  
-Commandé le (\*)/reçu le (\*) :  
-Nom du (des) consommateur(s) :  
-Adresse du (des) comsommateur(s) :  
-Signature du (des) consommateur(s) (uniquement en cas de notification du présent formulaire sur papier) :  
-Date :  
-(\*) Rayez la mention inutile.
+Vous pouvez exercer votre droit de rétractation directement en ligne via la fonctionnalité de rétractation disponible en bas de page du Site dans la section « Besoin d’aide ? » , identifiée par la mention « Me rétracter ». Cette fonctionnalité est accessible gratuitement pendant toute la durée du délai de rétractation. Elle vous permet de soumettre une déclaration de rétractation en ligne en renseignant votre nom et prénom, vos coordonnées, les informations permettant d'identifier votre commande, ainsi que l’adresse mail par laquelle vous souhaitez recevoir l'accusé de réception. La déclaration est soumise via la fonctionnalité de confirmation identifiée par la mention « Valider ma rétractation ».Un accusé de réception mentionnant le contenu de votre déclaration ainsi que la date et l'heure de son envoi vous sera adressé sur support durable dans un délai raisonnable.
 
 ### 6.2 Retour
 
@@ -477,7 +464,7 @@ Pour toute question relative à la norme Européenne REACH, veuillez nous contac
 
 ### 10.3 Consignes de tri
 
-![https://media.vertbaudet.fr/medias/44/0/66908/1030793276/triman.png](https://media.vertbaudet.fr/medias/44/0/26809/1304986041/volumineux.png "https://media.vertbaudet.fr/medias/44/0/66908/1030793276/triman.png") En fonction des catégories de produit, des consignes de tri permettent d’orienter le consommateur vers la fin de vie la plus adaptée. Elles sont apposées sur l’ensemble des Produits de consommation qui sont collectés par des éco-organismes et dont la « recyclabilité » est assurée. Les catégories de produit concernées sont les catalogues papiers, prospectus commerciaux, les équipements d’ameublements, les jouets, les équipements électriques et électroniques, les piles et accumulateurs, les textiles ou encore les chaussures. Ils doivent donc être triés par vos soins. La consigne de tri peut figurer sur les Produits ou sur l’emballage, la notice ou tout autre support y compris dématérialisé.
+![https://media.vertbaudet.fr/medias/44/0/66908/741670317/triman.png](https://media.vertbaudet.fr/medias/44/0/26809/1304986041/volumineux.png "https://media.vertbaudet.fr/medias/44/0/66908/741670317/triman.png") En fonction des catégories de produit, des consignes de tri permettent d’orienter le consommateur vers la fin de vie la plus adaptée. Elles sont apposées sur l’ensemble des Produits de consommation qui sont collectés par des éco-organismes et dont la « recyclabilité » est assurée. Les catégories de produit concernées sont les catalogues papiers, prospectus commerciaux, les équipements d’ameublements, les jouets, les équipements électriques et électroniques, les piles et accumulateurs, les textiles ou encore les chaussures. Ils doivent donc être triés par vos soins. La consigne de tri peut figurer sur les Produits ou sur l’emballage, la notice ou tout autre support y compris dématérialisé.
 
 ### 10.4 Identifiants uniques
 
