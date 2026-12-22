@@ -92,7 +92,8 @@ Le groupe Trainline, c'est-à-dire nous, se compose de :
 *   **Trainline.com Limited**, une société immatriculée en Angleterre (numéro d'immatriculation de la société: 3846791). Son siège est situé au 1 Stonecutter Street, Londres, EC4A 4AH, Royaume-Uni; et
 *   **Trainline SAS** est une société par actions simplifiée immatriculée auprès de la chambre de commerce de Paris sous le n° 512 277 450, avec n° de TVA FR 58 512 277 450 et un capital social de 1 766 960,14 €. Son siège social se trouve au cœur de la capitale, au 20 rue Saint-Georges, 75009 Paris.  
     *   Nous sommes immatriculés au registre des opérateurs de voyages et de séjours d'Atout France sous le numéro IM078100022. Atout France se trouve au 79-81 rue de Clichy, 75009 Paris, France.
-    *   Notre garantie financière est assurée par Groupama Assurance-crédit & Caution SA – 3 Place Marcel Paul –92 000 NANTERRE.
+    *   Notre garantie financière est assurée par Arcus Solutions, 3 cours Charlemagne, 69002 Lyon, France.
+        
     *   Notre assurance de responsabilité civile est souscrite chez MMA IARD, 14 boulevard Marie et Alexandre Oyon, 72030 Le Mans, France.
 
 Chaque fois que nous employons « nous », nous entendons le groupe Trainline. Quand nous employons « vous », nous faisons référence à un « utilisateur » ou « client » de nos services.
@@ -110,7 +111,7 @@ Si vous souhaitez déposer une réclamation, vous pouvez le faire via le formula
 
 Si vous voyagez au Royaume-Uni avec une compagnie ferroviaire britannique, vous pouvez poser votre question à l'un de nos agents via notre [chat en ligne](https://support.thetrainline.com/en/support/tickets/new?chat). Le chat est actuellement accessible tous les jours de la semaine, de 8 h à 22 h (heure du Royaume-Uni).
 
-Lors de l'utilisation de l'application, vous pouvez également avoir accès à des outils automatisés ou basés sur l'IA conçus pour fournir des informations générales sur les voyages, ainsi qu'une assistance client. Pour en savoir plus sur ces outils, y compris leurs limites et leur disponibilité, veuillez vous référer à la section 3 des présentes conditions générales de vente.
+Lors de l'utilisation de l'application, vous pouvez également avoir accès à des outils basés sur l'IA conçus pour fournir des informations générales sur les voyages, ainsi qu'une assistance client. Pour plus d'informations sur ces outils, y compris leurs limites et leur disponibilité, veuillez consulter la section 3 des présentes Conditions générales. 
 
 ### 2.3 Nous appeler
 
@@ -129,6 +130,8 @@ Si vous souhaitez déposer une réclamation, vous pouvez le faire en nous appela
 Nous sommes joignables par téléphone du lundi au vendredi, de 9 h à 17 h (heure du Royaume-Uni). 
 
 Vous pouvez nous appeler au 0333 200 8088 pour faire une réservation ou gérer une réservation existante. Composez le +44 333 200 8088 si vous nous appelez depuis un pays autre que le Royaume-Uni. Veuillez noter qu'il n'est pas possible d'appeler ce numéro pour réserver un billet. Les appels en provenance du Royaume-Uni coûtent 2 pence la minute, plus les frais d'accès de votre opérateur (ces frais peuvent être inclus dans votre forfait téléphonique). Les appels provenant de l'extérieur du Royaume-Uni peuvent coûter plus cher.
+
+Lorsque vous nous appelez, il se peut que nous utilisions des outils basés sur l'IA pour vous aider dans le cadre de votre réservation. Pour plus d'informations sur ces outils, y compris leurs limites et leur disponibilité, veuillez consulter la section 3 des présentes Conditions générales. 
 
 Nous ne pouvons discuter des détails de la réservation qu'avec la personne qui a effectué la réservation, pour des raisons de protection des données. Pensez à vous munir de votre référence si possible, elle nous aidera à retrouver votre trajet.
 
@@ -173,7 +176,7 @@ En plus de ce qui précède, Trainline peut également fournir une gamme de serv
 
 Vous pouvez également recevoir des informations d'assistance au voyage concernant les compensations en cas de retard, les mises à jour en direct ou les niveaux de fréquentation.
 
-Vous pouvez interagir avec des assistants qui offrent un service client de haut niveau et fournissent des réponses générées par l'IA à vos questions sur votre voyage.
+Vous pouvez interagir avec des assistants automatisés qui offrent un service client de haut niveau et fournissent des réponses générées par l'IA à vos questions sur votre voyage.
 
 Comment certaines informations d'assistance au voyage sont générées automatiquement, elles peuvent parfois être inexactes, incomplètes ou indisponibles et ne doivent pas être considérées comme des informations de voyage faisant autorité.
 
@@ -195,11 +198,11 @@ L'éligibilité et les montants de compensation définitifs sont déterminés un
 
 ### 3.2 Utilisation de nos services
 
-Via notre site Web [www.thetrainline.com](http://www.trainline.com/) (que nous appellerons notre « site Web ») et nos applications mobiles iOS et Android (que nous appellerons nos « applis »), vous pouvez consulter les horaires et les prix des billets de train ou de bus, acheter des cartes de réduction et réserver des billets directement (nous appellerons ce service notre « service de réservation »). Pour télécharger notre application, veuillez vous rendre sur l'Apple Store, sur Google Play ou sur la plate-forme Huawei AppGallery.
+Sur le site web www.trainline.com (notre « site web ») et via nos applications mobiles pour iOS et Android (nos « applications »), vous pouvez consulter les horaires et les tarifs des billets pour vos trajets en train ou en bus (« Transport »), acheter des cartes de réduction et réserver vos billets directement (notre « service de réservation »).
 
-Vous devez être âgé(e) d'au moins 16 ans pour utiliser notre service de réservation. Si vous avez 16 ou 17 ans, vous aurez besoin de la permission d'un parent ou tuteur. Nous nous réservons le droit de refuser l'accès à notre site Web ou à nos applications, ou de rejeter une transaction effectuée par le biais de notre service de réservation si vous n'avez pas l'âge requis ou si nous estimons avoir une raison légitime de le faire.
+Nous sommes un agent officiel de transporteurs (les « transporteurs »), mais nous ne gérons pas directement ces services de transport. Nous sommes uniquement responsables de notre service de réservation, comme expliqué dans les présentes Conditions générales.
 
-Vous devrez payer tout frais associé à l'utilisation de notre service de réservation (par exemple, les frais d'accès Internet et de données mobiles). Nous nous sommes efforcés de couvrir une large gamme d'appareils, mais nos apps ne fonctionnent pas sur tous. Le liste d'appareils sur lesquels nos apps fonctionnent est indiquée sur le magasin d'apps concerné avant le téléchargement.
+Vous devrez payer tout frais associé à l'utilisation de notre service de réservation (par exemple, les frais d'accès Internet et de données mobiles). Nous nous sommes efforcés de couvrir une large gamme d'appareils, mais nos applications ne fonctionnent pas sur tous. La liste d'appareils sur lesquels nos applications fonctionnent est indiquée sur le magasin d'applications concerné avant le téléchargement.
 
 Nous sommes un agent officiel pour le compte de transporteurs ferroviaires et de bus (nous les appellerons « les transporteurs » à partir de maintenant), mais nous ne proposons pas ces services nous-mêmes. Nous sommes seulement responsables de notre service de réservation, dans la mesure des présentes conditions générales. Et lorsque vous utilisez notre service de réservation (même si vous ne faites que le consulter), vous reconnaissez avoir lu et compris que votre utilisation est soumise aux conditions générales présentées ici et à notre [Politique de confidentialité](https://www.thetrainline.com/fr/terms/privacy).
 
@@ -227,14 +230,18 @@ Nous nous réservons le droit de désactiver un compte, ou toute fonctionnalité
 
 ### 3.4 Réservations de groupe
 
-Vous pouvez réserver des billets pour un groupe de personnes (le « passager »/les « passagers ») via notre service de réservation. Vous êtes responsable des renseignements personnels fournis pour chaque passager et vous devez vous assurer que ces passagers consentent au partage de ces informations. Des informations comme les noms des passagers seront peut-être utilisées pour émettre vos billets. Il est également possible que les transporteurs vérifient certaines informations pour déterminer si ces passagers peuvent voyager avec eux. Veuillez donc vous assurer que les informations fournies sont correctes – nous ne pourrons être tenus responsables de toute faute de frappe ou d'orthographe que vous pourriez faire.
+Vous pouvez réserver des billets pour un groupe de personnes (le « passager »/les « passagers ») via notre service de réservation. Vous êtes responsable des renseignements personnels fournis pour chaque passager et vous devez vous assurer que ces passagers consentent au partage de ces informations.
+
+Les données telles que les noms des passagers peuvent être utilisées pour émettre vos billets et peuvent être vérifiées par les transporteurs afin de vous permettre de voyager sur leurs lignes. Veillez donc à ce que les informations fournies soient correctes, car nous ne pouvons être tenus responsables des éventuelles fautes d'orthographe ou des erreurs de frappe que vous pourriez commettre.
 
 4\. Billets
 -----------
 
 ### 4.1 Informations générales
 
-Nous proposons des services de réservation pour un large éventail de services de transport en train ou en bus au Royaume-Uni, en Europe et ailleurs.  Nous vous donnerons des informations détaillées sur les services spécifiques et les différents types de billets proposés lors votre réservation.
+Nous proposons des services de réservation pour un large éventail de services de Transport au Royaume-Uni, en Europe et ailleurs.
+
+Nous vous donnerons des informations détaillées sur les services spécifiques et les différents types de billets proposés lors votre réservation.
 
 Quand vous réservez un billet auprès de nous, les conditions générales du transporteur concerné s'appliquent également (en plus des présentes Conditions générales de vente). Ne vous inquiétez pas, nous vous donnerons la possibilité de consulter ces conditions générales avant le paiement, de sorte que vous puissiez effectuer votre achat en toute connaissance de cause.
 
@@ -258,13 +265,17 @@ Toutefois, si votre train en correspondance est géré par un transporteur qui a
 
 Nous indiquerons toujours les options disponibles au cours du processus de réservation et partagerons toute information et instructions pertinentes. Veuillez noter que pour certains transporteurs ou services, les modes de livraison mentionnés ci-dessous ne sont pas tous possibles.
 
-Une fois votre billet réservé, nous vous l'enverrons aussi vite que possible et avant le départ de votre train ou bus dans tous les cas. L'un des transporteurs avec lequel nous travaillons, OUIGO, préfère vous envoyer vos billets directement. Attendez-vous donc à recevoir un e-mail de leur part si vous avez réservé des billets à bord de leurs trains.
+Une fois la réservation effectuée, nous vous enverrons les billets dans les plus brefs délais et, dans tous les cas, avant le départ de votre moyen de Transport.
 
-Quelle que soit la méthode choisie pour recevoir votre billet, vous devrez être en possession de ce billet avant votre voyage en train ou bus. Pour certains services, il se peut que le retrait en gare soit la seule option possible. Vous devrez alors prévoir suffisamment de temps pour retirer votre billet avant l'embarquement. Si vous ne montrez pas un billet valide lors du contrôle, vous devrez vous acquitter du plein tarif du billet et d'une amende – ce dont vous vous passeriez bien, n'est-ce pas ? Les billets ne sont pas transférables, à moins que nos conditions générales ou celles des transporteurs indiquent clairement le contraire. Cela signifie que vous ne devez laisser personne utiliser votre billet à votre place.
+L'un des transporteurs avec lequel nous travaillons, OUIGO, préfère vous envoyer vos billets directement. Attendez-vous donc à recevoir un e-mail de leur part si vous avez réservé des billets à bord de leurs trains.
+
+Quelle que soit la méthode choisie pour recevoir votre billet, vous devrez être en possession de ce billet avant de monter à bord de votre moyen de Transport.
+
+Pour certains services, il se peut que le retrait en gare soit la seule option possible. Vous devrez alors prévoir suffisamment de temps pour retirer votre billet avant l'embarquement. Si vous ne montrez pas un billet valide lors du contrôle, vous devrez vous acquitter du plein tarif du billet et d'une amende – ce dont vous vous passeriez bien, n'est-ce pas ? Les billets ne sont pas transférables, à moins que nos conditions générales ou celles des transporteurs indiquent clairement le contraire. Cela signifie que vous ne devez laisser personne utiliser votre billet à votre place.
 
 ### 4.3 E-billets
 
-Les [e-billets](https://www.thetrainline.com/information/digital-tickets) sont envoyés par e-mail sous forme de PDF en pièce jointe – vous aurez donc besoin d'un appareil mobile capable d'ouvrir un PDF et disposant d'un accès Internet pour recevoir l'e-mail. Vous pourrez utiliser votre e-billet de l'une des façons suivantes :
+Les [e-billets](https://www.thetrainline.com/information/mobile-tickets) sont envoyés par e-mail sous forme de PDF en pièce jointe – vous aurez donc besoin d'un appareil mobile capable d'ouvrir un PDF et disposant d'un accès Internet pour recevoir l'e-mail. Vous pourrez utiliser votre e-billet de l'une des façons suivantes :
 
 *   Ouvrez le PDF en pièce jointe et présentez l'e-billet sur votre appareil mobile ;
 *   Téléchargez l'e-billet dans notre app ;
@@ -275,11 +286,17 @@ Un e-billet peut être utilisé uniquement par un client pour un voyage valide. 
 
 ### 4.4 Mobile Tickets 
 
-Les [Mobile Tickets](https://www.thetrainline.com/information/digital-tickets) sont uniquement proposés pour certains trajets et il est nécessaire d'avoir notre app pour les utiliser. Vous devrez activer votre Mobile Ticket avant de monter à bord du train afin qu'il soit valide. Vous devrez être en mesure de présenter votre Mobile Ticket sur votre appareil (téléphone, tablette, etc.) de sorte qu'il soit parfaitement lisible. Si des Mobile Tickets ont été réservés pour plus d'un passager, tous les passagers devront voyager ensemble.
+Les [Mobile Tickets](https://www.thetrainline.com/information/digital-tickets) sont uniquement proposés pour certains trajets et il est nécessaire d'avoir notre app pour les utiliser. Vous devrez activer votre Mobile Ticket avant de monter à bord du train afin qu'il soit valide.
+
+Vous devrez activer votre billet mobile avant d'embarquer et d'utiliser les services du transporteur afin qu'il soit valable. Vous devrez être en mesure de présenter votre billet mobile sur votre appareil (téléphone, tablette, etc.) de sorte qu'il soit parfaitement lisible.
+
+Si des Mobile Tickets ont été réservés pour plus d'un passager, tous les passagers devront voyager ensemble.
 
 ### 4.5 Retrait des billets en gare
 
-Vous devrez prévoir suffisamment de temps pour retirer vos billets avant d'embarquer dans le train ou le bus. Vous devrez avoir votre référence de retrait de billets et (sauf indication contraire) la carte de crédit / débit utilisée pour la réservation. Veuillez noter toutes les instructions de retrait indiquées lors du processus de réservation, par exemple les horaires d'ouverture de la gare.
+Vous devrez prévoir suffisamment de temps pour retirer vos billets avant de monter à bord de votre moyen de Transport.
+
+Vous devrez avoir votre référence de retrait de billets et (sauf indication contraire) la carte de crédit / débit utilisée pour la réservation. Veuillez noter toutes les instructions de retrait indiquées lors du processus de réservation, par exemple les horaires d'ouverture de la gare.
 
 Si vous n'êtes pas en mesure de retirer vos billets (dans le cas où le distributeur de billets serait hors service, par exemple), vous devrez contacter le personnel de la gare pour obtenir de l'aide.
 
@@ -345,7 +362,9 @@ Si vous n'êtes pas en possession du bon billet ou abonnement, vous pourriez éc
 
 ### 5.3 Cartes avec photo (Photocards)
 
-Pour la plupart des abonnements, vous aurez besoin d'une carte avec photo (Photocard) valide (dont les informations correspondent à celles de votre abonnement) **avant** d'acheter l'abonnement. Nous pouvons vous [fournir gratuitement une Photocard](https://support.thetrainline.com/en/support/solutions/articles/78000000450-how-can-i-get-a-photocard-) afin que vous puissiez vous en munir pour voyager. Nous vous indiquerons au cours du processus de réservation si l'abonnement sélectionné requiert une Photocard.
+Pour la plupart des Season Tickets, vous devrez présenter une carte avec photo en cours de validité (dont les informations correspondent à celles de votre abonnement) avant d'acheter un abonnement.
+
+Nous pouvons vous [fournir gratuitement une Photocard](https://support.thetrainline.com/en/support/solutions/articles/78000000450-how-can-i-get-a-photocard-) afin que vous puissiez vous en munir pour voyager. Nous vous indiquerons au cours du processus de réservation si l'abonnement sélectionné requiert une Photocard.
 
 Les enfants âgés de 5 à 15 ans (inclus) doivent aussi être en possession d'une Photocard s'ils utilisent un abonnement. Il est possible de s'en procurer une dans la plupart des gares. 
 
@@ -357,7 +376,9 @@ Nous proposons aujourd'hui les abonnements au format numérique. Mais les abonne
 
 ### 5.5 Abonnements (Season Tickets) de remplacement
 
-Si votre abonnement de remplacement est perdu ou volé, nous pouvons en émettre un nouveau, mais il est possible que nous (Trainline), ou la compagnie ferroviaire, devions vous contacter pour essayer de comprendre les circonstances de la perte ou du vol et vous demander des éléments prouvant la véracité de votre déclaration. Nous nous réservons le droit de refuser l'émission d'un abonnement de remplacement si nous estimons que cette demande est liée à des activités frauduleuses. 
+Si votre abonnement de remplacement est perdu ou volé, nous pouvons en émettre un nouveau, mais il est possible que nous (Trainline), ou la compagnie ferroviaire, devions vous contacter pour essayer de comprendre les circonstances de la perte ou du vol et vous demander des éléments prouvant la véracité de votre déclaration.
+
+Nous nous réservons le droit de refuser l'émission d'un abonnement de remplacement si nous estimons que cette demande est liée à des activités frauduleuses. 
 
 ### 5.6 Remboursements des abonnements (Season Tickets)
 
@@ -370,11 +391,11 @@ Vous pouvez faire une demande de remboursement pour la portion restante de votre
 
 Pour calculer le remboursement des abonnements papier, nous supposons que la période restante commence trois jours avant la date de réception de l'abonnement retourné. Pour les abonnements numériques, nous déterminons la date en fonction des informations que nous transmet le transporteur ou Transport for London (selon le cas). Si vous n'avez pas pu demander un remboursement de votre abonnement au moment où vous avez cessé de l'utiliser car vous étiez malade, nous pouvons nous baser sur la date de début de votre maladie pour calculer le montant du remboursement. Toutefois, vous devez être en mesure de nous fournir [un certificat médical ou un autre document attestant de votre maladie](https://support.thetrainline.com/en/support/solutions/articles/78000000390-can-i-get-a-refund-on-my-season-ticket-).
 
-Le montant des remboursements est basé sur le prix que vous a coûté votre abonnement, duquel sont soustraits les coûts des éventuels abonnements et billets supplémentaires qu'aurait nécessité un aller-retour pour chaque jour de semaine lors duquel votre abonnement était en votre possession. Nous facturons 10 £ pour tous les remboursements d'abonnement. 
+Le montant des remboursements est basé sur le prix que vous a coûté votre abonnement, duquel sont soustraits les coûts des éventuels abonnements et billets supplémentaires qu'aurait nécessité un aller-retour pour chaque jour de semaine lors duquel votre abonnement était en votre possession. Nous facturons 10 £ pour tous les remboursements d'abonnement.
 
 N'oubliez pas qu'en achetant un abonnement annuel, vous bénéficiez de 52 semaines de voyages pour le prix de 40. Le montant du remboursement est donc basé sur les voyages que vous avez effectués sur les 40 semaines pour lesquelles vous avez payé (et non sur 52 semaines). Nous utilisons la même méthode de calcul pour les abonnements hebdomadaires, mensuels et personnalisés. 
 
-Si vous souhaitez vous faire rembourser un abonnement, il se peut que nous vous demandions des informations supplémentaires (par exemple : un document attestant d'une nouvelle adresse, d'un nouvel emploi, d'un licenciement ou d'une longue maladie). Il se peut également que nous vous contactions pour essayer de comprendre pourquoi vous avez demandé un remboursement.   
+Si vous souhaitez vous faire rembourser un abonnement, il se peut que nous vous demandions des informations supplémentaires (par exemple : un document attestant d'une nouvelle adresse, d'un nouvel emploi, d'un licenciement ou d'une longue maladie). Il se peut également que nous vous contactions pour essayer de comprendre pourquoi vous avez demandé un remboursement.  
 
 Si vous souhaitez obtenir un remboursement lié à un Flexi Season Ticket, vous devez en faire la demande avant la fin de la période de validité de 28 jours. Veuillez noter qu'une fois un Day Pass activé, il ne peut plus être désactivé ou remboursé.
 
@@ -434,7 +455,9 @@ Nous acceptons tous les moyens de paiement suivants :
 **Dollar américain ($) / Dollar australien (A$) / Dollar canadien (C$) / Franc suisse (CHF) / Couronne suédoise (SEK) / Couronne danoise (DKK) / Couronne norvégienne (NOK) / Yen japonais (JPY)**
 
 *   Cartes de paiement (pour toutes les devises listées ci-dessus : Visa, Mastercard, Maestro ; pour toutes les devises listées ci-dessus à l'exception de JPY : American Express)
+    
 *   PayPal (à l'exception de NOK, JPY et DKK pour le moment)
+    
 *   Apple Pay
 *   Google Pay
 
@@ -456,7 +479,9 @@ Nous pouvons aussi afficher les prix dans d'autres devises via notre service de 
 
 Tout remboursement reçu, qu'il soit partiel ou total, ainsi que tous frais associés, seront calculés à partir du montant payé au moment de l'achat et dans la devise choisie.
 
-Si vous utilisez une carte de crédit ou de débit associée à un compte bancaire dans une autre devise pour acheter votre billet, votre banque risque de vous facturer des frais (par exemple, si votre carte de crédit est liée à un compte en dollars mais que vous achetez des billets dont le prix est en livres). Et si vous demandez un remboursement, vous risquez d'être soumis aux fluctuations de devises entre la date d'achat de votre billet et le moment où il sera remboursé. Ainsi, votre banque pourra appliquer le taux de change en vigueur au moment du remboursement, qu'il ait changé de valeur ou pas depuis la date de votre achat.
+Si vous utilisez une carte de crédit ou de débit associée à un compte bancaire dans une autre devise pour acheter votre billet, votre banque risque de vous facturer des frais (par exemple, si votre carte de crédit est liée à un compte en dollars, mais que vous achetez des billets dont le prix est en livres).
+
+Et si vous demandez un remboursement, vous risquez d'être soumis aux fluctuations de devises entre la date d'achat de votre billet et le moment où il sera remboursé. Ainsi, votre banque pourra appliquer le taux de change en vigueur au moment du remboursement, qu'il ait changé de valeur ou pas depuis la date de votre achat.
 
 Veuillez consulter [FAQ](https://support.thetrainline.com/fr/support/solutions/articles/78000000381-comment-fonctionnent-les-r%C3%A9servations-multi-devises-) pour plus d'informations.
 
@@ -485,7 +510,7 @@ Pour avoir des informations sur les remboursements et les modifications des abon
 
 ### 7.2 Voyages en train au Royaume-Uni
 
-Remboursements automatiques pour les voyages en train au Royaume-Uni
+**Remboursements automatiques pour les voyages en train au Royaume-Uni**
 
 Si vous avez réservé un billet remboursable (par exemple, un billet Anytime ou Off-Peak), que vous avez sélectionné « billet au départ » et que vous n'avez pas retiré votre billet avant la date d'expiration, vous pourriez bénéficier d'un remboursement automatique. Si c'est le cas, nous utiliserons votre moyen de paiement original pour vous rembourser, tant que celui-ci est toujours valide. Si ce n'est pas le cas (par exemple, si votre carte a expiré), vous devrez suivre [notre processus d'annulation](https://support.thetrainline.com/fr/support/solutions/articles/78000000501-annuler-un-billet).
 
@@ -561,7 +586,7 @@ Nous pourrons vous offrir une compensation ou un remboursement au nom du transpo
 
 ### 7.7 Billets multiples et correspondances
 
-Lorsque vous achetez plusieurs billets en une seule transaction (cela inclut les Réservations combinées en Union européenne mentionnées dans le paragraphe 4.1 ci-dessus), chaque billet représente un contrat distinct avec chacun des transporteurs concernés.
+Lorsque vous achetez plusieurs billets en une seule transaction (ce que nous appelons ici « réservation combinée »), chaque billet représente un contrat distinct avec chacun des transporteurs concernés.
 
 Nous ne pouvons garantir la poursuite de votre voyage si votre premier train est annulé ou supprimé, en particulier lorsque vous avez des billets séparés, dont certains sont non-échangeables ou non-remboursables.
 
@@ -712,21 +737,15 @@ Elle offre également les avantages suivants :
 
 Votre carte de réduction SNCF est personnelle et nominative. Lorsque vous voyagez avec une carte de réduction, une pièce d'identité pourra vous être demandée en gare ou à bord du train. L'achat d'une carte de réduction SNCF est soumis aux Conditions générales de vente détaillées ici, ainsi qu'aux Conditions générales de SNCF que vous pouvez consulter [ici](https://www.sncf-voyageurs.com/fr/voyagez-avec-nous/en-france/tarifs-grandes-lignes/conditions-generales-de-vente/). Les conditions générales de SNCF contiennent des détails sur les types de trajets, de trains et de billets pour lesquels les cartes de réduction sont valables, ainsi que des détails sur l'utilisation des cartes lors du voyage, y compris des informations sur les amendes encourues.
 
-Les cartes de réduction SNCF vendues sur Trainline sont uniquement remboursables sans frais dans les 14 jours suivant l'achat, si aucun billet n'a été acheté avec les cartes. Non remboursable après cette date. Veuillez consulter les Conditions générales de SNCF pour plus de détails.
+Les cartes de réduction SNCF vendues sur Trainline sont uniquement remboursables si la demande est faite avant la date de début de validité, avec application d'une retenue de 10 %. Veuillez consulter les Conditions générales de SNCF pour plus de détails.
 
-Le droit de rétractation est applicable à partir du 11/10/2022 pour les abonnements Carte Avantage TGV INOUI, Carte Liberté TGV INOUI et Forfait sous certaines conditions. Il s'applique également lorsque la carte ou l'abonnement a été acheté avec une réduction. 
+Le droit de rétractation est applicable pour les abonnements Carte Avantage TGV INOUI, Carte Liberté TGV INOUI et Forfait sous certaines conditions. Il s'applique également lorsque la carte ou l'abonnement a été acheté avec une réduction. 
 
 **Délai légal de rétractation** : pour tout abonnement Carte Liberté TGV INOUI, Carte Avantage TGV INOUI ou Forfait, le client a un délai de rétractation de quatorze (14) jours civils à compter du lendemain de la date d'achat.
 
 **Comment faire ?** Les Cartes Avantage TGV INOUI, Cartes Liberté TGV INOUI et Forfaits achetés à distance (Internet, téléphone ou courrier) ou à une borne libre-service en gare sont éligibles au droit de rétractation. Ce dernier s'applique également si la carte ou l'abonnement n'a pas été utilisé. Si aucun trajet n'a été effectué, le droit de rétractation est accordé et le titulaire de la carte de réduction ou de l'abonnement Forfait est remboursé intégralement. Veuillez noter que toutes les réservations ultérieures seront annulées lors du traitement de la demande de rétractation. Si le titulaire de la carte ou de l'abonnement a effectué des trajets entre la date de son abonnement et celle de sa demande de rétractation, et même si le délai légal de quatorze (14) jours est respecté, le droit de rétractation ne peut être considéré comme exercé de bonne foi. Par conséquent, la demande de rétractation ne saurait être prise en considération.
 
-Pour exercer son droit de rétractation, le client sera invité à présenter sa demande à partir du 11/10/2022, en remplissant le formulaire [accessible ici](https://support.thetrainline.com/fr/support/tickets/new?customer_type=leisure) : si la demande de rétractation est acceptée, le remboursement complet de la carte ou de l'abonnement s'effectue sur le moyen de paiement utilisé lors de l'achat. 
-
-**Cas particuliers des abonnements Avantage TGV INOUI, Liberté TGV INOUI et Forfait achetés avant le 11/10/2022**
-
-Si la carte de réduction ou l'abonnement Forfait a été acheté avant le 10/11/2022, le droit de rétractation s’applique à partir du 10/11/2022 même si la date de début de validité n'est pas passée. Le décompte du délai de rétractation commence le lendemain de l'achat de la carte ou de l'abonnement. Si ce délai ne dépasse pas 14 jours, l'exercice du droit de rétractation est accepté. La carte de réduction ou l'abonnement peut alors être remboursé.
-
-Sinon, le droit de rétractation ne s'applique plus et la carte ou l'abonnement n'est plus remboursable, même si la date de début de validité n'est pas passée.
+Pour exercer son droit de rétractation, le client sera invité à présenter sa demande en remplissant le formulaire [accessible ici](https://support.thetrainline.com/fr/support/tickets/new?customer_type=leisure) : si la demande de rétractation est acceptée, le remboursement complet de la carte ou de l'abonnement s'effectue sur le moyen de paiement utilisé lors de l'achat. 
 
 9\. Autres services de Trainline
 --------------------------------
@@ -765,21 +784,37 @@ Vous pouvez acheter des produits et services tiers (ferroviaires et non-ferrovia
 
 Avant de réserver avec un fournisseur tiers, il est important que vous preniez connaissance de leurs conditions générales parce que toute réservation – qu'elle soit effectuée sur leur site web, leur application ou directement via notre service de réservation – crée un contrat entre vous et le fournisseur tiers concerné. Cela signifie que vous devrez peut-être régler vos échanges, annulations ou problèmes directement avec eux. Nous vous donnerons la possibilité de consulter les conditions générales du transporteur concerné avant le paiement.
 
-### 9.4 Assurance
+### 9.4 Réservations d'hôtels et locations de voitures
+
+Lorsque vous réservez un hébergement à l'hôtel ou un service de location de voiture via notre plateforme, l'hébergement ou le service de location de voiture correspondant vous est fourni directement par l'hôtel ou le prestataire de location de voiture. Trainline agit uniquement en tant qu'intermédiaire pour le Prestataire tiers concerné afin de faciliter votre réservation et ne vous fournit pas directement l'hébergement ou le service de location de voiture.
+
+Votre contrat d'hébergement ou de location de voiture est conclu directement avec le Prestataire tiers, et non avec Trainline. À condition que vous ayez sélectionné le prestataire d'hébergement ou de location de voiture avec une compétence et une diligence raisonnables, nous ne sommes pas responsables de l'hébergement ou de la location de voiture proprement dits, de la fourniture de tout hébergement, de location de voiture ou de services connexes, ni des actes ou manquements de tout propriétaire, exploitant ou gestionnaire de l'hébergement, prestataire de location de voiture, employé, agent, sous-traitant ou autre tiers fournissant ces services.
+
+Les détails spécifiques des conditions générales du Prestataire tiers vous seront communiqués avant que vous ne confirmiez votre réservation.
+
+Si vous avez réservé un hôtel et/ou une location de voiture dans le cadre d'un « forfait », des conditions supplémentaires s'appliquent. Pour plus d'informations, veuillez consulter la clause 16.
+
+### 9.5 Assurance
 
 **Royaume-Uni**
 
 **Annulation toutes causes**
 
-Les polices d'assurance sont proposées par l'entreprise tierce Companjon au Royaume-Uni et non Trainline. Les détails concernant Companjon et les conditions des polices d'assurance proposées se trouvent dans les conditions générales de vente distinctes disponibles avant et après l'achat.
+Les polices d'assurance sont proposées par l'entreprise tierce Cover Genius et non Trainline. Les détails concernant Cover Genius et les conditions des polices d'assurance proposées se trouvent dans les conditions générales de vente distinctes disponibles avant et après l'achat.
 
-Toute question concernant l'Annulation toutes causes au Royaume-Uni, y compris concernant l'indemnisation, doit être adressée directement à Companjon via sa page de FAQ : [**https://www.companjon.com/en/trainline-uk/**](https://www.companjon.com/en/trainline-uk/) (en anglais).
+Toute question concernant l'Annulation toutes causes au Royaume-Uni, y compris concernant l'indemnisation, doit être adressée directement à Cover Genius via sa page de FAQ : https://www.xcover.com/en/help/partners/trainline
 
-Trainline.com est un représentant désigné de **Advent Solutions Management Limited** (opérant sous le nom de « OneAdvent ») qui est réglementée et autorisée par la Financial Conduct Authority sous le numéro 308751.
+Trainline.com est un représentant officiel de Cover Genius Ltd, mandataire d'Helvetia Global Solutions Ltd. XCover.com (opérant sous le nom de « Cover Genius »), dont le siège social est situé à l'adresse suivante : C/O Corporation Service Company (UK) Ltd, 5 Churchill Place, 10th Floor, Londres, Royaume-Uni, E14 5HU. Cover Genius Ltd est une société enregistrée en Angleterre et au Pays de Galles. Elle est agréée et réglementée par la Financial Conduct Authority sous le numéro d'enregistrement 750711.
 
 **Assurance voyage**
 
-**Pour les polices souscrites après le 1er** **septembre 2023 :**
+**Pour les polices souscrites à partir du 24 novembre 2025 :**
+
+Cette assurance est souscrite auprès d'Helvetia Global Solutions Ltd, succursale au Royaume-Uni. Helvetia Global Solutions Ltd est une société constituée au Liechtenstein, sous le numéro d'enregistrement 0002191766-9. Forme juridique : société anonyme (à responsabilité limitée).
+
+La succursale au Royaume-Uni de Helvetia Global Solutions Ltd est immatriculée en Angleterre et au pays de Galles sous le numéro d'établissement au Royaume-Uni BR024650. Adresse de l'établissement au Royaume-Uni : 6 Bevis Marks, Londres, EC3A 7BA. Helvetia Global Solutions Ltd est autorisée et réglementée par la Financial Market Authority du Liechtenstein. Autorisée par la Prudential Regulation Authority. Soumise à la réglementation de la Financial Conduct Authority et à la réglementation limitée de la Prudential Regulation Authority. Immatriculée auprès du Financial Services Register sous le numéro de référence d'entreprise 454140.
+
+**Pour les polices souscrites entre le 1er** **septembre 2023 et le 30 Novembre 2025:**
 
 Cette assurance est émise par ERGO Travel Insurance Services Ltd (ETI) au nom de Great Lakes Insurance UK Limited.
 
@@ -789,7 +824,7 @@ Great Lakes Insurance UK Limited est autorisée par la Prudential Regulation Aut
 
 ERGO Travel Insurance Services Ltd (ETI) est immatriculée en Angleterre et au Pays de Galles sous le numéro de société 11091555. Autorisée et réglementée par la Financial Conduct Authority, immatriculée 805870, le siège social est situé au 10 Fenchurch Avenue, Londres, EC3M 5BN.
 
-**Pour les polices souscrites entre le 1er janvier 2021 et le31 août 2023 :**
+**Pour les polices souscrites entre le 1er janvier 2021 et le 31 août 2023 :**
 
 Great Lakes Insurance SE est une compagnie d'assurance allemande dont le siège est situé au Königinstrasse 107, 80802 Munich. Bureau de la succursale britannique : 10 Fenchurch Avenue, Londres, EC3M 5BN, immatriculée SE000083. Great Lakes Insurance SE, la succursale britannique, est autorisée et réglementée par la Bundesanstalt für Finanzdienstleistungsaufsicht. Considérée autorisée par la Prudential Regulation Authority. Soumise à la réglementation de la Financial Conduct Authority et à la réglementation limitée de la Prudential Regulation Authority. Les détails du Temporary Permissions Regime, qui permet aux entreprises de l'EEE d'opérer au Royaume-Uni pendant une période limitée tandis qu'elles demandent une autorisation complète, sont disponibles sur le site Web de la Financial Conduct Authority.
 
@@ -799,19 +834,15 @@ ERGO Travel Insurance Services Ltd (ETI) est immatriculée au Royaume-Uni sous l
 
 **Annulation toutes causes**
 
-Veuillez noter que le prix du billet ne comprend pas d'assurance. Une assurance séparée peut être proposées pour certains types de billets pour les voyages au sein de l'EEE. Ces polices d'assurance sont proposées par l'entreprise tierce Companjon Insurance DAC et non Trainline. Les détails concernant Companjon et les conditions des polices d'assurance proposées se trouvent dans les conditions générales de vente distinctes disponibles avant et après l'achat.
+Veuillez noter que le prix du billet ne comprend pas d'assurance. Une assurance séparée peut être proposées pour certains types de billets pour les voyages au sein de l'EEE.
 
-Toute question concernant l'assurance dans l'EEE, y compris concernant l'indemnisation, doit être adressée directement à Companjon via sa page de FAQ : [https://www.companjon.com/en/trainline/](https://www.companjon.com/en/trainline/) (en anglais).
+Ces polices d'assurance sont fournies par un tiers, Cover Genius Europe B.V., et non par Trainline. Le présent contrat d'assurance (« police ») est fourni par XCover.com, nom commercial de Cover Genius Europe B.V., dont le siège social est situé à Vijzelstraat 20, 3e étage, 1017HK, Amsterdam. Cover Genius Europe B.V. est une société enregistrée aux Pays-Bas et est une entreprise agréée et réglementée par l'AFM sous le numéro de licence 12046177. Les détails concernant Cover Genius et les conditions des polices d'assurance proposées se trouvent dans les conditions générales de vente distinctes disponibles avant et après l'achat. Ces dispositions s'appliquent aux polices souscrites à compter du 10 novembre 2025.
 
-Si vous achetez l'Annulation toutes causes dans l'EEE, le distributeur est Trainline SAS.
+Toute question concernant l'assurance EEE, y compris concernant l'indemnisation, doit être adressée directement à Cover Genius via sa page de FAQ : xcover.com/en/help/partners/trainline
 
-**États-Unis**
+Si vous souscrivez l'Annulation toutes causes dans l'EEE, le distributeur est Trainline SAS.
 
-**Annulation toutes causes**
-
-Ce service de flexibilité est proposé par l'entreprise tierce Companjon et non Trainline. Les détails concernant Companjon et les conditions se trouvent dans les conditions générales de vente distinctes disponibles avant et après l'achat.
-
-### 9.5 Codes promo
+### 9.6 Codes promo
 
 De temps en temps, Trainline peut vous offrir un code de réduction (ci-après individuellement dénommé « code promo »). Les conditions énoncées dans la présente section, ainsi que toutes les autres conditions qui vous sont communiquées par le biais d'une page de renvoi, d'un message modal sur le site ou dans l'application, d'un e-mail ou de toute autre forme de notification écrite, s'appliqueront à l'offre (ci-après individuellement dénommée « offre de code promo »).
 
@@ -830,7 +861,7 @@ Les conditions et restrictions suivantes s'appliquent à chaque offre de code pr
 
 Nous nous réservons le droit de refuser l'émission d'un code promo ou d'une offre de code promo à tout moment et de modifier à tout moment et sans préavis tout ou partie des éléments de chaque offre.
 
-### 9.6 Billets SplitSave au Royaume-Uni
+### 9.7 Billets SplitSave au Royaume-Uni
 
 SplitSave vous permet de faire des économies en divisant votre trajet en plusieurs billets.
 
@@ -838,7 +869,7 @@ Au lieu d'acheter un seul billet pour le trajet complet, vous payez moins cher e
 
 Pour en savoir plus, consultez la [FAQ](https://support.thetrainline.com/en/support/solutions/articles/78000000442-splitsave). 
 
-### 9.7 Prix Futés in France  
+### 9.8 Prix Futés in France  
 
 Lorsque vous achetez des billets Prix futés, vous achetez plusieurs billets en une seule transaction et chaque billet représente un contrat distinct avec chacun des transporteurs concernés. Vous pouvez acheter votre billet Prix futés en association avec n'importe quelle [carte de réduction](https://www.thetrainline.com/fr/terms#railcards) utilisable pour un trajet spécifique. 
 
@@ -870,12 +901,16 @@ Trainline n'est pas responsable des pertes ou des dommages causés par le retard
 
 Aucune disposition des présentes Conditions générales de vente ne limite ou n'exclut notre responsabilité en cas de décès ou de blessures corporelles causés par notre négligence ou celle de nos employés, agents ou sous-traitants (selon le cas) ; ou par un acte frauduleux ou une déclaration frauduleuse de notre part ou de celle de nos employés.
 
+Si vous avez réservé un Forfait, des conditions supplémentaires s'appliquent. Veuillez consulter la clause 16 pour plus d'informations sur notre responsabilité à votre égard concernant les forfaits.
+
 12\. Autres informations importantes
 ------------------------------------
 
 ### 12.1 Droit de rétractation
 
-En vertu du code de la consommation, les billets de train et de bus ne sont pas soumis au droit de rétractation. Cela signifie que vous ne pourrez pas bénéficier d'une période de réflexion de 14 jours pour les réservations effectuées sur notre site Web ou notre app. Veuillez consulter les sections 8.2 et 8.11 pour voir les conditions spécifiques relatives aux cartes de réduction.
+En vertu du code de la consommation, les billets de transport ne sont pas soumis au droit de rétractation.
+
+Cela signifie que vous ne pourrez pas bénéficier d'une période de réflexion de 14 jours pour les réservations effectuées sur notre site Web ou notre app. Veuillez consulter les sections 8.2 et 8.11 pour voir les conditions spécifiques relatives aux cartes de réduction.
 
 ### 12.2 Utilisation de Trainline
 
@@ -896,17 +931,11 @@ Vous n'avez pas le droit d'entreprendre les activités suivantes :
 *   De modifier, copier, de faire des travaux dérivés, ou d'inverser la compilation de n’importe quelle partie du service de réservation ou d'accéder au service de réservation afin de construire un site ou service similaire ou concurrent.
 *   D'utiliser tous moyens électroniques, y compris, mais sans s'y limiter, des robots, des araignées, des scripts ou tout autre outil automatique, pour accéder au service de réservation. De surveiller et copier les pages du service de réservation autres que les activités normales des moteurs de recherche disponibles sur le marché.
 
-### 12.3 Réglementation Linked Travel Arrangements (prestation de voyages liées)
-
-Étant donné que nous ne vendons, n'organisons ni ne régissons aucun forfait, les [Package Travel and Linked Travel Arrangements Regulations 2018](https://www.legislation.gov.uk/uksi/2018/634/contents/made) ne s'appliquent pas à notre service de réservation, et nous ne serons pas responsables de la bonne exécution de ces services supplémentaires. Pour tout problème, veuillez contacter le fournisseur tiers concerné.
-
-Si vous réservez des services de voyage supplémentaires via des liens sur notre site Web ou notre app dans les 24 heures suivant la confirmation de la réservation de votre trajet en train ou en bus, ces services de voyage seront intégrés à des « prestations de voyages liées », définies dans la directive de 2018 « The Package Travel and Linked Travel Arrangements Regulations » relative aux voyages à forfait et aux prestations de voyage liées. Dans ce cas, nous avons un système de protection qui permet à Trainline de recevoir le remboursement de votre paiement pour des services non fournis dans le cas de l'insolvabilité de Trainline. Veuillez noter que cette protection ne permet pas de fournir de remboursement dans le cas de l'insolvabilité des services de voyages supplémentaires. Dans le cas peu probable de notre insolvabilité, tout billet de bus ou de train acheté via notre service de réservation sera accepté par les transporteurs concernés.
-
-### 12.4 Propriété intellectuelle
+### 12.3 Propriété intellectuelle
 
 L'accès au site web et aux applications mobiles ne vous accorde aucun droit de propriété intellectuelle sur le site web et les applications mobiles autres que le droit de les utiliser conformément aux présentes conditions générales. Vous ne pouvez, sous aucune circonstance, copier, représenter, modifier, transmettre ou publier toute partie de notre site web ou de nos applications (quel que soit l'appareil utilisé) sans permission écrite claire de notre part, ou des sociétés de notre groupe. Si vous le faites, vous pourrez être poursuivi pour violation de nos droits ou tout autre action qui nous semblera appropriée.
 
-### 12.5 Preuves, litiges et résolution alternative de litige
+### 12.4 Preuves, litiges et résolution alternative de litige
 
 Toutes données stockées dans nos systèmes peuvent servir de preuves dans le cadre de réservations, demandes et tout autre élément liés à l'utilisation du site web et des applications mobiles. Ces données pourront servir de preuves valables, notamment dans le cadre de procédures judiciaires, au même titre que n'importe quel document écrit.
 
@@ -914,7 +943,7 @@ Pour toute question ou réclamation au sujet de notre service de réservation, n
 
 Si vous nous contactez à propos d'un problème et que nous ne sommes pas en mesure de le résoudre en suivant notre procédure interne de réclamation, veuillez suivre [ce lien](https://support.thetrainline.com/fr/support/solutions/articles/78000000386-les-droits-des-passagers-dans-le-cadre-du-r%C3%A8glement-sur-les-droits-des-voyageurs-ferroviaires-) pour découvrir vos possibilités de recours. Si vous vous trouvez au Royaume-Uni, vous pourrez peut-être poser votre réclamation non résolue auprès du médiateur Rail Ombudsman. Consultez [cette page](https://www.railombudsman.org/making-a-complaint/) pour en savoir plus sur la manière de procéder. Le service fourni par Rail Ombudsman est gratuit, à l'exception des frais annexes.
 
-### 12.6 Droit applicable et tribunaux compétents
+### 12.5 Droit applicable et tribunaux compétents
 
 À l'exception des sections 13, 14 et 15 ci-dessous, les lois applicables au Royaume-Uni s'appliqueront à ces Conditions générales de vente, et seuls les tribunaux du Royaume-Uni seront compétents pour traiter les litiges relatifs à ces dernières.
 
@@ -945,7 +974,7 @@ Votre réservation ne sera définitive qu'après paiement du montant total. 
 
 ### 13.3. Codes promo
 
-La clause suivante de la section 9.5 « Codes promo » ne s'applique pas aux consommateurs français : « Nous nous réservons le droit de refuser l'émission d'un code promo ou d'une offre de code promo à tout moment et de modifier à tout moment et sans préavis tout ou partie des éléments de chaque offre ».
+La clause suivante de la section 9.6 « Codes promo » ne s'applique pas aux consommateurs français : « Nous nous réservons le droit de refuser l'émission d'un code promo ou d'une offre de code promo à tout moment et de modifier à tout moment et sans préavis tout ou partie des éléments de chaque offre ».
 
 ### 13.4. Responsabilité
 
