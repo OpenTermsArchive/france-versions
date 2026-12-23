@@ -1,7 +1,7 @@
 Conditions générales de vente
 =============================
 
-Dernière mise à jour en décembre 2025.
+Dernière mise à jour en décembre 2026.
 
 Vous trouverez dans ces Conditions générales de vente des informations sur nos services de réservation et sur la façon dont vous pouvez gérer vos réservations, notamment concernant les échanges, remboursements et annulations, ainsi que les moyens de paiement.
 
@@ -83,6 +83,8 @@ Informations qui concernent uniquement nos clients américains
 [**15\. Clients en Italie**](#italy)
 
 Informations qui concernent uniquement nos clients italiens
+
+[**16\. Voyage à forfait**](#voyage-a-forfait)
 
 1\. Qui nous sommes
 -------------------
@@ -1132,3 +1134,222 @@ Uniquement après nous avoir envoyé votre réclamation, vous pouvez soumettre u
 
 *   si vous n'êtes pas satisfait des réponses reçues de notre part ; ou​
 *   si vous n'avez pas reçu de réponse de notre part dans un délai de 30 jours à compter de la date d'envoi de la réclamation​.
+
+16\. Voyages à forfait
+----------------------
+
+Voyage à forfait
+
+### 16.1 Réserver un Voyage à forfait
+
+Les conditions de la présente clause 16 s'appliquent exclusivement aux réservations de Forfaits effectuées via notre service de réservation.
+
+Si vous effectuez une réservation pour le compte d'une autre personne, vous confirmez que toutes les parties concernées par la réservation acceptent d'être liées par les présentes Conditions générales.
+
+Lorsque vous réservez le Transport en même temps qu'au moins un autre service de voyage, tel qu'un hébergement à l'hôtel, une location de voiture ou d'autres services touristiques (par exemple, des billets pour des attractions), à un prix global ou dans le cadre d'une seule et même procédure de réservation, vous réservez un forfait organisé par nos soins (« Forfait »).
+
+Il s'agira d'un forfait « multi-contrats », ce qui signifie que nous organiserons pour vous la conclusion de contrats distincts avec le prestataire tiers de chaque service, tel que le transporteur, le prestataire d'hébergement ou le prestataire de services de location de voiture indiqué dans la confirmation de votre réservation (« Prestataire tiers »), pour lequel nous agissons en qualité d'agents. En tant qu'« organisateur » du Forfait, nous avons envers vous les responsabilités définies dans les présentes Conditions générales et par la législation relative aux voyages à forfait.
+
+Lorsque votre réservation comprend des « autres services touristiques », avec un seul autre élément de service de voyage (tel que le transport, l'hébergement ou la location de voiture), cette combinaison ne constituera un Forfait que si les « autres services touristiques » :
+
+*   ne font pas intrinsèquement partie du Transport, de l'hébergement à l'hôtel ou de la location de voiture ;
+*   ne constituent pas une partie significative de la valeur du Forfait (au moins 25 % de la valeur du Forfait) et ne représentent pas non plus une caractéristique essentielle du Forfait ;
+*   ne sont pas achetés après le début de la prestation de Transport, de l'hébergement à l'hôtel ou de la location de voiture.
+
+Les références à la « législation relative aux voyages à forfait » figurant dans les présentes Conditions générales désignent :
+
+*   Pour les clients de l'EEE : la directive (UE) 2015/2302 relative aux voyages à forfait, telle que transposée en droit national ; et
+*   Pour les clients du Royaume-Uni : le règlement de 2018 sur les voyages à forfait et les arrangements de voyage liés.
+
+Si vous réservez un Forfait, votre réservation est soumise à des droits et protections supplémentaires prévus par la législation relative aux voyages à forfait. Vous trouverez plus d'informations sur ces droits et protections [ici](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000031632248) .
+
+Veuillez noter que :
+
+*   pour les clients situés au Royaume-Uni, TL.com sera l'organisateur du Forfait ; et
+*   Pour les clients situés dans l'EEE, TL SAS sera l'organisateur du Forfait.
+
+Ceci sera clairement indiqué dans la confirmation de réservation. Consultez la section 1 pour plus d'informations sur Trainline Group.
+
+### 16.2 Protection contre l'insolvabilité
+
+**Clients du Royaume-Uni**
+
+L'ABTOT(Association of Bonded Travel Organisers Trust Limited) offre une protection financière en vertu du Règlement de 2018 sur les voyages à forfait et les arrangements de voyage liés pour Trainline.com (5744) et, en cas d'insolvabilité de Trainline.com, une protection est prévue pour les Forfaits ne comprenant pas de vols.
+
+La couverture ABTOT prévoit un remboursement si vous n'avez pas encore effectué votre voyage ou, si vous vous trouvez à l'étranger au moment de l'insolvabilité de Trainline.com, votre rapatriement vers votre point de départ, si le transport était inclus dans votre Forfait. Remarque : les réservations effectuées en dehors du Royaume-Uni ne sont couvertes par l'ABTOT que si elles ont été achetées directement via Trainline.com.
+
+Dans le cas improbable où vous auriez besoin d'aide lors d'un séjour à l'étranger en raison de la faillite de Trainline.com, contactez le service d'assistance ABTOT, disponible 24 h/24 et 7 j/7, au 01702 811397 et précisez que vous êtes client d'une agence de voyage protégée par l'ABTOT.
+
+Consultez la réglementation de 2018 relative aux voyages à forfait et aux prestations de voyage liées à l'adresse suivante : https://www.legislation.gov.uk/uksi/2018/634/contents/made.
+
+Vous trouverez plus d'informations sur ABTOT, y compris ses coordonnées, ici : [https://www.abtot.com/](https://www.abtot.com/).
+
+**Clients de l'EEE**
+
+Nous sommes immatriculés au registre des opérateurs de voyages et de séjours d'Atout France sous le numéro IM078100022. Atout France se trouve au 79-81, rue de Clichy, 75009 Paris, France.
+
+Notre garantie financière est assurée par Arcus Solutions, 3 cours Charlemagne, 69002 Lyon, France.
+
+Notre assurance de responsabilité civile est souscrite chez MMA IARD, 14 boulevard Marie et Alexandre Oyon, 72030 Le Mans, France.
+
+### 16.3 Changements de prix
+
+Le prix total du Forfait comprend toutes les taxes, redevances et frais obligatoires applicables dont nous avons connaissance et qui peuvent être raisonnablement calculées à l'avance.
+
+Nous nous réservons le droit d'augmenter le prix de votre réservation confirmée uniquement pour tenir compte des hausses résultant directement des variations : (i) du prix du transport des passagers dues à des variations du coût du carburant ou d'autres sources d'énergie ; (ii) du niveau des taxes ou des frais applicables au Forfait et imposés par des tiers non directement impliqués dans l'exécution du Forfait, y compris les taxes de séjour, les taxes d'aéroport ou les droits d'embarquement ou de débarquement dans les ports et aéroports ; et (iii) des taux de change applicables au Forfait. Si nous devions augmenter le prix pour l'une de ces raisons, nous vous en informerions au moins 20 jours avant la date de début du Forfait, par un moyen durable (tel qu'un e-mail), en vous fournissant une explication des raisons de cette augmentation et de la manière dont elle a été calculée.
+
+Si l'augmentation de prix dépasse 8 % du prix total du forfait, vous aurez la possibilité de :
+
+   (a) accepter l'augmentation du prix ;
+
+   (b) accepter une modification portant sur un autre Forfait, si nous sommes en mesure d'en proposer un (s'il est de qualité inférieure, la différence de prix vous sera remboursée) ;
+
+   (c) résilier le contrat de voyage à forfait sans payer de frais d'annulation et obtenir un remboursement intégral dans un délai de 14 jours.
+
+Nous vous accorderons un délai raisonnable pour prendre une décision, qui sera normalement de 7 jours à compter de la notification de l'augmentation de prix. Si nous n'avons pas de nouvelles de votre part dans ce délai, nous vous enverrons un rappel, après quoi nous serons en droit d'annuler votre réservation et de procéder à un remboursement.
+
+Si le prix de votre réservation confirmée diminue pour l'une des raisons mentionnées ci-dessus, vous bénéficierez d'une réduction de prix correspondante, déduction faite des éventuels frais administratifs raisonnables que nous aurons engagés à ce titre, dont nous vous fournirons la preuve sur simple demande. Toutefois, veuillez noter que les services de voyage ne sont pas toujours achetés dans la devise locale et que certaines variations apparentes n'ont aucune incidence sur le prix de votre réservation en raison des protections contractuelles et autres dispositions en vigueur.
+
+Aucune modification ne sera apportée au prix de votre réservation confirmée au cours des 20 jours précédant le départ, et aucun remboursement ne sera versé pendant cette période en raison de réductions de prix effectuées conformément à la présente clause.
+
+### 16.4 Votre droit de modifier ou de transférer votre réservation de Forfait
+
+Si, après avoir reçu la confirmation de votre réservation, vous souhaitez modifier votre Forfait de quelque manière que ce soit, par exemple la date de départ ou l'hébergement choisis, nous ferons de notre mieux pour coordonner ces modifications avec les Prestataires tiers, mais cela ne sera pas toujours possible. Toute demande de modification doit être soumise par écrit via le formulaire « Nous contacter » par la personne ayant effectué la réservation.
+
+Trainline peut également facturer des frais de gestion pour le traitement de votre demande de remboursement ou de modification. Veuillez noter que ces frais peuvent augmenter à mesure que la date de départ approche et qu'il est donc recommandé de nous contacter dès que possible.
+
+Vous pouvez céder votre Forfait à une autre personne, sous réserve du respect des conditions suivantes :
+
+   (i) la personne à laquelle vous cédez votre place remplit toutes les conditions applicables au Forfait ;
+
+   (ii) les demandes de transfert doivent nous être adressées par écrit via le formulaire « Nous contacter », au moins 7 jours avant la date de début du Forfait, et doivent être accompagnées du nom et des autres informations concernant la personne qui vous remplacera ;
+
+   (iii) vous et la personne à laquelle vous cédez le Forfait serez tous deux tenus de régler les frais raisonnables que nous aurons engagés et/ou qui nous auront été facturés par des Prestataires tiers à la suite de cette cession, dont les détails, accompagnés des pièces justificatives correspondantes, seront fournis sur demande, ainsi que tout solde restant dû au titre de la réservation ; et
+
+   (iv) la personne à qui vous cédez le Forfait doit accepter les présentes Conditions générales.
+
+Remarque : certains services de voyage inclus dans votre Forfait peuvent ne pas être modifiables ou transférables, conformément aux conditions du Prestataire tiers concerné. En particulier, de nombreux billets de train sont émis au nom d'un passager spécifique et, dans la plupart des cas, ne sont pas transférables. Par conséquent, le transporteur concerné (ou tout autre Prestataire tiers) pourrait considérer la modification du nom comme une annulation, appliquer les frais d'annulation correspondants et exiger le paiement d'un nouveau billet. Ces frais devront être réglés par vos soins avant que toute modification puisse être effectuée.
+
+Si vous ne parvenez pas à trouver une personne pour vous remplacer, vous pouvez choisir d'annuler votre réservation ; dans ce cas, les frais d'annulation indiqués à la section 16.5 s'appliqueront. Dans le cas contraire, aucun remboursement ne sera accordé aux clients qui n'effectuent pas le voyage ou pour les services de voyage non utilisés.
+
+### 16.5 Votre droit d'annulation
+
+Vous pouvez annuler votre réservation confirmée à tout moment avant le début du Forfait, en nous en informant par écrit via le formulaire « Nous contacter ». L'annulation prendra effet dès réception de votre notification.
+
+Étant donné que nous supportons des frais liés à une réservation annulée (y compris, les montants qui nous sont facturés par les Prestataires tiers), des frais d'annulation vous seront facturés par personne.
+
+Le montant des frais d'annulation sera déterminé en fonction : (a) de la proximité entre la date d'annulation et la date de début de votre Forfait, (b) des frais d'annulation appliqués par le Prestataire tiers et (c) des économies éventuelles sur les coûts prévus, y compris les recettes éventuelles provenant d'une utilisation alternative des services de voyage ou les coûts que nous ou le Prestataire tiers ne sommes plus tenus de verser à des tiers.
+
+Trainline peut également facturer des frais de gestion pour le traitement de votre demande de remboursement ou de modification. Le montant de ces frais varie en fonction du prix du billet et vous sera indiqué avant que vous n'envoyiez votre demande de remboursement ou de modification. Vous trouverez plus d'informations sur nos frais de gestion actuels dans notre FAQ. Les frais de gestion applicables à votre demande seront ceux indiqués au moment où vous effectuez votre demande.
+
+Sur demande, nous pouvons fournir une justification pour toute pénalité d'annulation. Les remboursements (déduction faite des éventuelles pénalités d'annulation et des frais de gestion applicables) seront effectués dans un délai de 14 jours à compter de la résiliation.
+
+Aucune pénalité d'annulation ne s'applique en cas de Circonstances exceptionnelles et inévitables (telles que définies à la section 16.9) survenant à la destination ou dans ses environs immédiats, et ayant une incidence significative sur la réalisation du Forfait ou sur le transport des passagers vers la destination. Si vous annulez dans ces circonstances, vous recevrez un remboursement intégral de toutes les sommes versées pour votre Forfait dans les 14 jours suivant l'annulation, mais vous n'aurez droit à aucune indemnisation.
+
+Certains services de voyage inclus dans votre Forfait peuvent ne pas être remboursables, modifiables ou transférables après leur confirmation (par exemple, les billets de train non remboursables). Dans ces cas-là, les frais d'annulation peuvent s'élever jusqu'à 100 % du coût de cette partie du Forfait, en plus des frais éventuels facturés par le Prestataire tiers et des frais de gestion de Trainline.
+
+Conformément à la législation relative à la protection des consommateurs, les Forfaits ne sont pas soumis au droit de rétractation prévu par la loi. Cela signifie que vous n'avez pas le droit légal de changer d'avis et d'annuler votre Forfait dans un délai de 14 jours pour obtenir un remboursement.
+
+### 16.6 Notre responsabilité envers vous concernant l'exécution du Forfait
+
+Bien que nous agissions en tant qu'agents pour le compte de Prestataires tiers, en notre qualité d'« organisateur », nous assumerons la responsabilité de votre Forfait conformément à la législation relative aux forfaits de voyage, comme indiqué dans la présente section. Cela signifie que nous sommes responsables de la bonne exécution des prestations de voyage incluses dans votre Forfait, telles qu'indiquées dans la confirmation de réservation.
+
+Sous réserve des présentes Conditions générales, si l'un des services de voyage inclus dans votre Forfait n'est pas fourni conformément au contrat, vous devez nous en informer sans retard injustifié. L'absence de notification en temps utile pourrait avoir une incidence sur votre droit à une réduction du prix ou à une indemnisation. Nous nous efforcerons de résoudre le problème dans un délai raisonnable, sauf si cela s'avère impossible ou entraîne des coûts disproportionnés.
+
+Vous avez droit : (a) à une réduction du prix pour toute période durant laquelle les services n'ont pas été fournis conformément au contrat (à moins que le problème ne vous soit imputable) ; et (b) à une indemnisation pour toute perte subie de ce fait (sous réserve des dispositions de la clause 16.10). Le montant de cette réduction de prix ou de cette indemnisation sera calculé en tenant compte de tous les facteurs pertinents, y compris, à titre d'exemple et sans s'y limiter : (i) le respect de la procédure de réclamation décrite dans les présentes Conditions générales ; et (ii) la mesure dans laquelle notre négligence, celle de nos employés ou celle du Prestataire tiers a affecté la jouissance globale du Forfait. Remarque : il vous incombe de prouver que nous ou le Prestataire tiers avons agi avec négligence si vous souhaitez déposer une réclamation à notre encontre.
+
+Les services de voyage compris dans votre Forfait sont fournis par des Prestataires tiers indépendants, qui les fournissent conformément à leurs propres conditions générales, lesquelles feront partie intégrante de votre contrat avec nous. Certaines de ces conditions générales peuvent limiter ou exclure la responsabilité du Prestataire tiers à votre égard, généralement conformément aux conventions internationales applicables.
+
+Nous ne serons pas responsables si la non-exécution ou l'exécution incorrecte des prestations de voyage est due : (i) à des actes et/ou omissions de la personne concernée ; (ii) à un acte ou une omission imprévisible ou inévitable d'un tiers étranger au Forfait ; ou (iii) à des Circonstances exceptionnelles et inévitables (telles que définies à la section 16.9).
+
+Si nous ne parvenons pas à résoudre un problème important dans un délai raisonnable, vous pouvez résilier le contrat sans encourir de pénalité d'annulation et demander une réduction du prix et/ou une indemnisation, selon les circonstances. Vous pouvez également demander le remboursement des frais raisonnablement engagés pour tenter de résoudre le problème par vous-même, sauf s'il est impossible de remédier au défaut de conformité.
+
+Si nous ne sommes pas en mesure de fournir les services convenus, nous vous proposerons des solutions alternatives adaptées, sans frais supplémentaires. Si ces solutions alternatives sont de qualité inférieure ou plus onéreuses, vous pourriez avoir droit à une réduction proportionnelle du prix, à une indemnisation, ou aux deux.
+
+Si, en raison de Circonstances exceptionnelles et inévitables (telles que définies à la clause 16.9), il vous est impossible de regagner votre point de départ avant la date de retour prévue dans votre Forfait, nous prendrons en charge les frais d'hébergement nécessaires (dans la mesure du possible, d'un niveau comparable) pour un maximum de trois nuits. Cette limite ne s'applique pas aux personnes à mobilité réduite et à leurs accompagnateurs, aux femmes enceintes et aux mineurs non accompagnés, ni aux personnes nécessitant une assistance médicale, à condition qu'elles nous aient informés de ces besoins au moins 48 heures avant le début de la réservation du forfait.
+
+Notre responsabilité au titre de la présente section est plafonnée comme suit :
+
+   (i) Perte et/ou dommage des bagages, des effets personnels et de l'argent : le montant maximal que nous serons tenus de verser au titre de ces demandes correspondra au montant de la franchise prévue par votre police d'assurance applicable à ce type de sinistre, par personne et au total, car vous êtes tenu de disposer d'une assurance adéquate pour couvrir toute perte de cette nature.
+
+   (ii) Réclamations ne relevant pas du point (i) ci-dessus et ne concernant ni blessure, ni maladie, ni décès : jusqu'à trois fois le prix total du Forfait payé par la personne concernée ou pour son compte.
+
+   (iii) Demandes relatives à des voyages internationaux en avion, par voie maritime et en train, ou à des séjours à l'hôtel : dans tous les cas, notre responsabilité sera limitée dans la même mesure que celle d'un transporteur au sens des Conventions applicables, notamment : la Convention de Berne/COTIF (en ce qui concerne les voyages en train) et la Convention de Paris (en ce qui concerne les séjours à l'hôtel). Vous pouvez nous demander une copie de ces conventions. En outre, vous acceptez que, pour ce voyage, les « Conditions de transport » propres au transporteur effectif ou à la société de transport s'appliquent. Lorsque nous organisons votre transport, nous nous appuyons sur les conditions générales contenues dans ces conventions internationales et dans les « Conditions de transport » susmentionnées. Vous reconnaissez que l'ensemble des conditions générales contenues dans lesdites « Conditions de transport » font partie intégrante de votre contrat avec nous, ainsi que du contrat avec la société de transport, et que ces « Conditions de transport » sont réputées incluses dans le présent contrat par référence.
+
+Ce plafonnement n'affecte pas vos droits en vertu de la législation applicable sur les droits des passagers.
+
+Nous déclinons toute responsabilité pour :
+
+   (i) tout service ne faisant pas partie du contrat que nous avons conclu avec vous concernant le Forfait. Cela inclut, par exemple : (i) tout service supplémentaire que vous achetez directement auprès d'un Prestataire tiers ; (ii) tout service ou toute installation que l'hôtel ou tout autre prestataire accepte de mettre à votre disposition, dans la mesure où ces services ou installations ne sont pas présentés sur notre site Web comme faisant partie de votre Forfait et où nous n'avons pas convenu de les organiser dans le cadre de notre contrat avec vous ; et (iii) toute excursion ou activité que vous achetez directement auprès de tiers pendant votre voyage ;
+
+   (ii) tout dommage, perte, dépense ou autre somme de quelque nature que ce soit que, sur la base des informations que vous nous avez fournies concernant votre réservation avant que nous ne l'acceptions, nous n'aurions pas pu raisonnablement prévoir que vous subiriez ou engageriez si nous avions manqué à notre contrat avec vous ; ou
+
+   (iii) toute dépense ou perte liée à une activité professionnelle ou commerciale ou en découlant (y compris, les pertes de revenus résultant d'une activité indépendante), ou toute perte indirecte ou consécutive de quelque nature que ce soit.
+
+### 16.7 Modifications avant le départ
+
+Il peut arriver que nous devions apporter une modification à votre réservation confirmée. Nous nous réservons le droit de le faire à tout moment. La plupart des modifications sont mineures. Toutefois, il peut arriver que nous devions vous informer d'une modification importante que nous sommes contraints d'apporter aux caractéristiques principales du Forfait, ou du fait que nous ne sommes pas en mesure de répondre à l'une de vos demandes particulières que nous avions acceptées.
+
+Dans l'éventualité peu probable où nous devrions apporter une modification importante, nous vous en informerons sans délai et vous proposerons : (a) d'accepter la modification (si celle-ci entraîne une réservation de qualité inférieure ou à un coût moindre, nous vous rembourserons la différence de prix) ; (b) de refuser la modification proposée et annuler la réservation, auquel cas nous vous rembourserons intégralement toutes les sommes versées dans un délai de 14 jours ; ou (c) de refuser la modification proposée, annuler la réservation et choisir un Forfait de remplacement, si nous sommes en mesure d'en proposer un. Si vous décidez d'opter pour un Forfait de remplacement, nous vous informerons des conséquences que ce choix aura sur le prix de votre réservation. Si la solution de remplacement est d'une qualité ou d'un coût inférieur, nous vous rembourserons la différence de prix.
+
+Nous vous accorderons un délai raisonnable pour prendre une décision, qui sera normalement de 7 jours à compter de la notification de la modification proposée. Si nous n'avons pas de nouvelles de votre part dans ce délai, nous vous enverrons un rappel, après quoi nous serons en droit d'annuler la réservation et de procéder à un remboursement.
+
+Si vous décidez de refuser la modification proposée et d'annuler la réservation avec un remboursement intégral de toutes les sommes versées, vous pourriez également avoir droit à une indemnisation conformément à la section 16.10 ci-dessous.
+
+Les options mentionnées ci-dessus ne sont pas disponibles si la modification apportée à votre réservation confirmée est mineure.
+
+### 16.8 Notre droit d'annulation
+
+Dans de rares cas, nous pourrions être amenés à annuler votre réservation confirmée et nous nous réservons le droit de le faire. Si nous devions annuler votre réservation, nous vous en informerions dès que possible et vous auriez droit au remboursement intégral de toutes les sommes que vous avez versées.
+
+Si nous sommes en mesure de le faire, nous vous proposerons un Forfait de remplacement et vous informerons de ses conséquences sur le prix de votre réservation. Si la réservation de remplacement est d'une qualité ou d'un coût inférieur, nous vous rembourserons la différence de prix. Si nous ne pouvons pas vous proposer de Forfait de remplacement, ou si vous préférez recevoir un remboursement, nous vous rembourserons intégralement toutes les sommes que vous avez versées dans un délai de 14 jours.
+
+Vous pourriez également avoir droit à une indemnisation en vertu de l'article 16.10 (sauf si l'annulation est due à des Circonstances exceptionnelles et inévitables).
+
+### 16.9 Circonstances exceptionnelles et inévitables
+
+Lorsque nous parlons de Circonstances exceptionnelles et inévitables, nous entendons une situation échappant au contrôle de la partie qui l'invoque, dont les conséquences n'auraient pas pu être évitées même en prenant toutes les mesures raisonnables.
+
+Cela peut inclure, par exemple, le déclenchement d'une guerre ou d'autres problèmes graves liés à la sécurité qui rendraient impossible d'atteindre la destination en toute sécurité, comme convenu dans le contrat de voyage à forfait.
+
+### 16.10 Compensation
+
+Si nous apportons une modification importante et que vous décidez d'annuler votre réservation, ou si nous devions annuler votre Forfait, outre le remboursement intégral de toutes les sommes que vous avez versées, nous vous verserons, sous réserve des dispositions du paragraphe suivant, une compensation raisonnable.
+
+Nous ne vous verserons aucune compensation si : (i) nous devons annuler votre réservation en raison d'un défaut de paiement intégral de votre part dans les délais prévus ; (ii) la modification ou l'annulation résulte de modifications que vous avez vous-même demandées à la réservation confirmée ; ou (iii) nous sommes contraints d'annuler ou de modifier votre réservation en raison de Circonstances exceptionnelles et inévitables (telles que définies à la section 16.9).
+
+### 16.11 Service d'assistance rapide
+
+Si vous rencontrez des difficultés ou avez besoin d'assistance pour quelque raison que ce soit pendant le déroulement de votre Forfait, vous devrez utiliser les numéros d'urgence indiqués dans la confirmation de réservation. Ces coordonnées comprennent les contacts d'urgence de nos prestataires, qui ont été désignés comme points de contact pour l'assistance en cas d'urgence pendant le déroulement de votre Forfait. Nous vous fournirons sans délai l'assistance adaptée aux circonstances, y compris, si nécessaire, une aide pour trouver des solutions alternatives. Vous devrez prendre en charge les frais que nous aurons engagés si l'assistance dont vous avez besoin résulte de vos actes ou omissions intentionnels ou de votre négligence.
+
+### 16.12 Réclamations concernant votre Forfait
+
+Si vous avez une réclamation concernant l'un des services de voyage inclus dans votre Forfait, vous devez la signaler sans délai au Prestataire tiers concerné. Cela permettra à ce dernier de régler votre réclamation pendant votre voyage.
+
+Si votre réclamation n'est pas résolue sur place, nous vous invitons à nous contacter en utilisant les coordonnées indiquées dans la Section 2 et nous ferons tout notre possible pour y remédier. Si nous ne parvenons pas à résoudre votre réclamation par le biais de notre procédure interne, nous vous invitons à la soumettre à nouveau dès que possible après votre retour chez vous, de préférence dans les 28 jours, en utilisant les coordonnées indiquées dans la Section 2 et en fournissant le numéro de référence de votre réservation ainsi que toutes les autres informations pertinentes.
+
+Si vous ne respectez pas l'obligation de signaler votre réclamation sur place, vous nous priverez de la possibilité de l'examiner et d'y remédier, ce qui pourrait avoir une incidence sur vos droits découlant de la présente réservation.
+
+### 16.13 Exigences en matière de passeport, de visa et d'immigration
+
+Nous ne pouvons fournir que des informations générales concernant les formalités relatives aux passeports, aux visas, à la santé et à l'immigration. Vous devrez vérifier les conditions applicables à votre situation particulière avant de partir.
+
+Nous vous invitons à consulter les informations les plus récentes concernant les conseils aux voyageurs et la sécurité relatifs à votre destination de vacances, notamment le site web du Foreign, Commonwealth & Development Office (FCDO) si vous partez du Royaume-Uni, ou celui de l'autorité gouvernementale équivalente de votre pays. https://www.gov.uk/browse/citizenship/passports https://www.gov.uk/travelaware
+
+Il vous incombe de vérifier, avant votre départ, les éventuelles alertes concernant les voyages à l'étranger et les informations de sécurité relatives à votre destination, ainsi que de vous tenir informé de toute modification apportée à ces recommandations.
+
+Nous déclinons toute responsabilité si vous ne pouvez pas voyager ou subissez toute autre perte parce que vous n'avez pas respecté les exigences relatives aux passeports, aux visas, à l'immigration ou aux formalités sanitaires.
+
+### 16.14 Assurance voyage
+
+L'une des conditions de votre réservation est que toutes les personnes participant au voyage soient couvertes par une assurance voyage adéquate.
+
+### 16.15 Arrangements de voyages liés
+
+Si vous réservez des services de voyage supplémentaires via des liens sur notre site Web ou notre application dans les 24 heures suivant la confirmation de la réservation de votre trajet en train ou en bus, ces services de voyage seront intégrés à des « prestations de voyages liées » (LTA), tels que définis par la législation relative aux voyages à forfait).
+
+Nous avons mis en place une protection prévoyant le remboursement des paiements que vous avez effectués à Trainline pour les services relevant de l'accord LTA et qui ne sont pas fournis en raison de l'insolvabilité de Trainline. Toutefois, dans la pratique, les cas dans lesquels cette protection s'applique devraient être très rares. En effet, une fois que le billet de train ou de bus acheté par notre intermédiaire a été émis, le transporteur concerné honorera votre réservation même si Trainline venait à faire faillite.
+
+Notre protection en cas d'insolvabilité pour les services LTA ne prévoit aucun remboursement en cas d'insolvabilité du prestataire des services de voyage supplémentaires concernés.
+
+Les réservations LTA ne bénéficieront PAS des droits applicables aux forfaits conformément à la législation relative aux voyages à forfait. Par conséquent, nous ne serons pas responsables de la bonne exécution de ces services de voyage supplémentaires. En cas de problème concernant l'un des services de voyage supplémentaires réservés dans le cadre d'un service de voyage associé, nous vous invitons à contacter directement le Prestataire tiers concerné.
