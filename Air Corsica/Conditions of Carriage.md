@@ -596,9 +596,9 @@ Tout enfant n'ayant pas atteint son deuxième anniversaire au moment du commence
 
 Les enfants âgés de plus de 2 ans et de moins de 4 ans doivent être obligatoirement accompagnés de leurs parents (père ou mère) ou confiés à un accompagnateur âgé d'au moins 18 ans.
 
-**10.3. Enfants de plus de 4 ans jusqu'à l'âge de 11 ans**
+**10.3. Mineurs non accompagnés (UM)**
 
-A compter de l'âge de 4 ans et jusqu'à l'âge de 11 ans, les enfants peuvent voyager sans être accompagnés par un adulte. Ils sont pris en charge par la compagnie et sont qualifiés d'UM (mineurs non accompagnés). Les UM doivent être signalés auprès de la compagnie par une demande écrite préalablement aux vols. Un nombre limité d'UM est accepté par vol. Il incombe à cet égard aux parents ou aux responsables de l'enfant de se renseigner préalablement.
+Pour les enfants voyageant seuls, la prise en charge en qualité de mineur non accompagné (UM) est obligatoire de 4 à 11 ans inclus sur les vols domestiques et de 5 à 14 ans inclus sur les vols internationaux. Les UM doivent être signalés auprès de la compagnie par une demande écrite préalablement aux vols. Un nombre limité d'UM est accepté par vol. Il incombe à cet égard aux parents ou aux responsables de l'enfant de se renseigner préalablement.
 
 Les personnes accompagnant un UM doivent attendre le décollage de l'avion avant de quitter l'aéroport de manière, à les reprendre en charge si besoin. A l'arrivée à destination, les UM ne pourront être remis qu'à la personne désignée par un des titulaires de l'autorité parentale. La personne désignée devra à cet égard justifier de son identité par un document d'identité officiel.
 
