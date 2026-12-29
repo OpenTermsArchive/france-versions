@@ -450,7 +450,7 @@ Vous pouvez les exercer, sous réserve de la fourniture d’une pièce justifica
 *   Vous désabonner des offres commerciales envoyées par SMS en répondant répondre « STOP» sur un numéro non surtaxé
 *   Vous opposer au suivi statistique de vos emails (pixels de suivi) en modifiant vos préférences via le lien dédié présent dans chacun de nos emails, ou en cliquant [ici](https://www.vertbaudet.fr/desinscriptionpixel.aspx). Cette opposition est indépendante de votre désabonnement aux communications commerciales : vous pouvez continuer à recevoir nos emails tout en refusant le suivi statistique de leur ouverture.
 *   Déterminer vos préférences en matière de Cookies selon les modalités décrites ci-dessus
-*   Contacter le délégué à la protection des données à l’adresse suivante : [dpo@vertbaudet.com](https://www.vertbaudet.fr/page/dpo@vertbaudet.com).
+*   Contacter le délégué à la protection des données à l’adresse suivante : [\[email protected\]](https://www.vertbaudet.fr/page/dpo@vertbaudet.com).
 *   Nous écrire à l’adresse postale suivante VERTBAUDET – Relations Clients – 36, avenue Alfred Lefrançois – 59200 Tourcoing
 
 N'oubliez pas de mentionner toutes vos coordonnées (nom, prénom, adresse, email et si possible n° de client...) afin que nous puissions faire le nécessaire dans les meilleurs délais.
