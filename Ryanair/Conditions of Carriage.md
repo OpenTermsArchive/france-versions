@@ -1752,35 +1752,53 @@ FAUTEUILS ROULANTS ÉLECTRIQUES ET SCOOTERS DE MOBILITÉ
 
 ========================================================
 
-Si vous voyagez avec une chaise roulante électrique ou un scooter pour personne à mobilité réduite, vous devez nous en informer au moins 48 heures avant votre vol et nous fournir :  
+Si vous voyagez avec une chaise roulante électrique ou un scooter pour personne à mobilité réduite, vous devez nous en informer au moins 48 heures avant votre vol et nous fournir :   
+   
  
 
 *   La marque et le modèle de la chaise roulante ou du scooter
+    
+
 *   Son poids
+    
+
 *   Sa hauteur lorsqu’il ou elle est plié(e)
-*   Vous devez également apporter le mode d’emploi avec vous à l’aéroport.
+    
 
-**Conditions générales**
+*   Vous devez également apporter le mode d’emploi avec vous à l’aéroport. 
+    
 
-Si la batterie au lithium, au gel ou sèche est conçue pour rester intégrée à la chaise roulante ou au scooter pour personne à mobilité réduite, qu’elle est correctement installée dans l’appareil et que l’alimentation est isolée, aucune limite de wattheures (Wh) ne s’applique lorsqu’elle est transportée en soute.  
+Conditions générales
+
+Si la batterie au lithium, au gel ou sèche est conçue pour rester intégrée à la chaise roulante ou au scooter pour personne à mobilité réduite, qu’elle est correctement installée dans l’appareil et que l’alimentation est isolée, aucune limite de wattheures (Wh) ne s’applique lorsqu’elle est transportée en soute.   
+   
  
 
-*   La chaise roulante ou le scooter doit être sécurisé selon l’une des méthodes suivantes :  
-    \- Retrait de la clé  
-    \- Désactivation à l’aide du joystick, d’un interrupteur ou d’un bouton d’isolement  - Utilisation d’un autre mécanisme d’isolement (par ex., connecteur Anderson, prise Airsafe)
+*   La chaise roulante ou le scooter doit être sécurisé selon l’une des méthodes suivantes :   
+    \- Retrait de la clé   
+    \- Désactivation à l’aide du joystick, d’un interrupteur ou d’un bouton d’isolement                                                    - Utilisation d’un autre mécanisme d’isolement (par ex., connecteur Anderson, prise Airsafe)
+    
 
-*   Une fois plié, la chaise roulante ou le scooter ne doit pas dépasser les dimensions suivantes :  
-    \- Hauteur : 81 cm  
-    \- Largeur : 119 cm  
+*   Une fois plié, la chaise roulante ou le scooter ne doit pas dépasser les dimensions suivantes :   
+    \- Hauteur : 81 cm   
+    \- Largeur : 119 cm   
     \- Profondeur : 119 cm
+    
 
 *   Si la ou les batteries au lithium sont conçues pour être retirées et transportées en cabine, leur capacité ne doit pas dépasser 1 batterie de 300 Wh ou 2 batteries de 160 Wh. En plus de cette ou ces batteries d’alimentation, vous pouvez également emporter avec vous une batterie de rechange au lithium ne dépassant pas les mêmes limites : 1 x 300 Wh ou 2 x 160 Wh.
-
-*   Batteries sèches ou au gel de rechange : aucune limite de wattheures (Wh) ne s’applique lorsqu’elles sont transportées en cabine.  
     
-*   La batterie doit être déconnectée et les bornes exposées doivent être protégées contre les courts-circuits.  
+
+*   Batteries sèches ou au gel de rechange : aucune limite de wattheures (Wh) ne s’applique lorsqu’elles sont transportées en cabine.
+    
+
+*   La batterie doit être déconnectée et les bornes exposées doivent être protégées contre les courts-circuits.   
+    
+
 *   Les chaises roulantes et les scooters pour personnes à mobilité réduite ne peuvent pas être transportés en cabine. Cependant, des chaises roulantes adaptées aux couloirs sont disponibles sur tous les vols, et l’équipage est formé pour aider les passagers à mobilité réduite à se rendre jusqu’à la porte des toilettes et à en revenir.
+    
+
 *   Il est fortement recommandé aux passagers de souscrire une assurance voyage couvrant les aides à la mobilité, la responsabilité des compagnies aériennes étant limitée en vertu de la Convention de Montréal de 1999.
+    
 
 OXYGÈNE
 
