@@ -1,4 +1,4 @@
-### Date d’entrée en vigueur : 25 June 2026
+### Date d’entrée en vigueur : 01 January 2027
 
 Conditions générales de transport
 =================================
@@ -66,7 +66,7 @@ ARTICLE 1 - DÉFINITIONS
 
 **Irlande**
 
-**Date d’entrée en vigueur : 25 June 2026**
+**Date d’entrée en vigueur : 1er janvier 2027**
 
 « **Nous** », « **notre** » **et** « **nous-mêmes** » désignent Ryanair DAC, Airside Business Park, Swords, Co Dublin, Ireland.
 
@@ -535,6 +535,16 @@ Les blocs d’alimentation peuvent être utilisés pour charger des appareils é
 Les blocs d’alimentation et les batteries de rechange au lithium doivent être transportés par le passager lui-même ou dans le bagage à main placé sous le siège devant lui. Les appareils et les batteries de plus de 100 Wh ne sont pas autorisés, ni en cabine ni en soute (à l’exception des batteries électriques de fauteuil roulant).  
   
 Les batteries de rechange, y compris les blocs d’alimentation, ne sont pas autorisées dans les bagages enregistrés.
+
+Boîtiers de batteries et blocs-batteries
+
+\- Un boîtier de batteries ou un bloc-batteries peut contenir plusieurs batteries ou cellules.
+
+\- Chaque boîtier de batteries ou bloc-batteries est traité comme une batterie aux fins de la limite de 100 Wh. La capacité nominale totale en watt-heures (Wh) de toutes les batteries du boîtier doit être additionnée et traitée comme une seule batterie.
+
+\- La capacité nominale combinée maximale autorisée est de 100 Wh.
+
+\- Parmi les exemples, on trouve les batteries d’ordinateurs portables, les blocs-batteries de concentrateurs d’oxygène portatifs (COP) et les cartouches de batterie d’appareil photo.
 
 8.5 Objets interdits en cabine
 
